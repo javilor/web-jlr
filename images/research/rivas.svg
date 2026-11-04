@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="106.44444mm"
+   height="112.88889mm"
+   viewBox="0 0 377.16533 399.99996"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="Rivas-Vaciamadrid.svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.35"
+     inkscape:cx="388.95103"
+     inkscape:cy="245.36156"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-left="25"
+     fit-margin-right="25"
+     fit-margin-top="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1301"
+     inkscape:window-height="744"
+     inkscape:window-x="65"
+     inkscape:window-y="24"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(1109.2825,-404.36977)">
+    <g
+       id="g4190"
+       transform="matrix(0.63420157,0,0,0.63332492,-429.54966,294.94234)">
+      <path
+         sodipodi:nodetypes="cccc"
+         inkscape:connector-curvature="0"
+         id="path4149"
+         d="m -932.11712,172.78271 157.67858,631.58705 157.67857,-631.58733 z"
+         style="fill:#f00000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1px;stroke-linecap:round;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path4153"
+         d="m -774.4377,197.32006 -17.69922,60.92968 35.50196,-0.0273 -17.80274,-60.90234 z m 17.80274,60.90234 25.12304,25.08203 30.47657,-55.65234 -55.59961,30.57031 z m 25.12304,25.08203 0.0313,35.50196 60.90039,-17.80079 -60.93165,-17.70117 z m -60.625,-25.05469 -55.65234,-30.47461 30.56836,55.59961 25.08398,-25.125 z m -25.08398,25.125 -60.90039,17.80274 60.92969,17.69922 -0.0293,-35.50196 z m 0.0293,35.50196 -30.47656,55.65234 55.60156,-30.56836 -25.125,-25.08398 z m 25.125,25.08398 17.80078,60.90039 17.70117,-60.92968 -35.50195,0.0293 z m 35.50195,-0.0293 55.65039,30.4746 -30.56836,-55.59765 -25.08203,25.12305 z"
+         style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.12881005;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    </g>
+  </g>
+</svg>
