@@ -1,0 +1,57 @@
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const navbar = document.querySelector('.navbar');
+  const collapse = document.getElementById('navbarCollapse');
+  const toggle = navbar?.querySelector('.navbar-toggler');
+  const names = [
+    ['github.com', 'GitHub'], ['linkedin.com', 'LinkedIn'],
+    ['x.com', 'X'], ['bsky.app', 'Bluesky'],
+    ['instagram.com', 'Instagram'], ['orcid.org', 'ORCID'],
+    ['scholar.google.com', 'Google Scholar'], ['mailto:', 'Correo electrónico']
+  ];
+  navbar?.querySelectorAll('.navbar-nav.ms-auto a').forEach(link => {
+    const href = link.getAttribute('href') || '';
+    const name = names.find(([part]) => href.includes(part))?.[1];
+    if (name) { link.setAttribute('aria-label', name); link.title = name; }
+  });
+  if (toggle && collapse) {
+    toggle.removeAttribute('role');
+    const label = () => toggle.setAttribute('aria-label',
+      toggle.getAttribute('aria-expanded') === 'true' ? 'Cerrar menú' : 'Abrir menú');
+    label();
+    collapse.addEventListener('shown.bs.collapse', label);
+    collapse.addEventListener('hidden.bs.collapse', label);
+    collapse.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && collapse.classList.contains('show')) {
+        toggle.click(); toggle.focus();
+      }
+    });
+  }
+  // Keep sticky filters below the real navbar height, including zoom.
+  if (navbar) {
+    const sync = () => {
+      if (!collapse?.classList.contains('show') && !collapse?.classList.contains('collapsing')) {
+        document.documentElement.style.setProperty('--site-navbar-height', `${navbar.getBoundingClientRect().height}px`);
+      }
+    };
+    sync();
+    if (typeof ResizeObserver !== 'undefined') new ResizeObserver(sync).observe(navbar);
+    collapse?.addEventListener('hidden.bs.collapse', sync);
+  }
+  [['research-tag-trigger', 'research-tag-panel'], ['pub-cat-trigger', 'pub-cat-panel']].forEach(([triggerId, panelId]) => {
+    const trigger = document.getElementById(triggerId);
+    const panel = document.getElementById(panelId);
+    if (!trigger || !panel) return;
+    const close = () => { panel.hidden = true; trigger.setAttribute('aria-expanded', 'false'); };
+    panel.addEventListener('click', event => { if (event.target.closest('button')) close(); });
+    [trigger, panel].forEach(element => element.addEventListener('keydown', event => {
+      if (event.key === 'Escape') { close(); trigger.focus(); }
+    }));
+  });
+  document.querySelectorAll('.research-filterbar, .pub-type-pills, .media-format-filters').forEach(row => {
+    row.setAttribute('tabindex', '0');
+    row.setAttribute('role', 'group');
+    row.setAttribute('aria-label', 'Tipos de contenido. Desplaza horizontalmente para ver todos los filtros.');
+  });
+});
+</script>
