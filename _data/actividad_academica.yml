@@ -1,0 +1,202 @@
+# Actividad académica. Vigencia pendiente de confirmación para entradas históricas del CV.
+evaluacion_cientifica:
+- nombre: South European Society and Politics
+  rol: Revisor académico
+  desde: '2018'
+  hasta: ''
+  url: https://www.tandfonline.com/journals/fses20
+  logo: images/medios/southeuropeansociety.png
+  vigencia: 
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: International Journal of Comparative Sociology
+  rol: Revisor académico
+  desde: '2020'
+  hasta: ''
+  url: https://journals.sagepub.com/home/cos
+  logo: images/medios/sage.png
+  vigencia: 
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: Revista Española de Ciencia Política
+  rol: Revisor académico
+  desde: ''
+  hasta: ''
+  url: https://recyt.fecyt.es/index.php/recp
+  logo: images/medios/recp.jpg
+  vigencia: 
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: Polish Political Science Review
+  rol: Revisor académico
+  desde: '2012'
+  hasta: ''
+  url: http://www.politicalreview.politologia.uni.wroc.pl/index.php/en/
+  logo: images/medios/polishpolitical.jpg
+  vigencia: 
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: Política y Sociedad
+  rol: Revisor académico
+  desde: '2012'
+  hasta: ''
+  url: http://revistas.ucm.es/index.php/POSO
+  logo: images/medios/politica_sociedad.jpg
+  vigencia: 
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: Eunomía
+  rol: Revisor académico
+  desde: '2012'
+  hasta: ''
+  url: http://eunomia.tirant.com
+  logo: images/medios/eunomia.png
+  vigencia: 
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+
+- nombre: Conference for eDemocracy and Open Government
+  rol: Revisor científico 
+  desde: '2013'
+  hasta: ''
+  url: ''
+  logo: ''
+  vigencia: 
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+
+
+
+
+
+asociaciones_academicas:
+- nombre: American Political Science Association (APSA)
+  rol: Afiliación 
+  detalle: ''
+  desde: ''
+  hasta: ''
+  url: ''
+  vigencia: 
+  logo: ''
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: International Political Science Association (IPSA)
+  rol: Afiliación 
+  detalle: 
+  desde: ''
+  hasta: ''
+  url: ''
+  vigencia:
+  logo: ''
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: Midwest Political Science Association (MPSA)
+  rol: Afiliación 
+  detalle: Grupo de partidos políticos
+  desde: ''
+  hasta: ''
+  url: ''
+  vigencia: 
+  logo: ''
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: European Consortium for Political Research (ECPR)
+  rol: Afiliación 
+  detalle: Grupo de democracia electrónica
+  desde: ''
+  hasta: ''
+  url: ''
+  vigencia:
+  logo: ''
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: Asociación Española de Ciencia Política y de la Administración (AECPA)
+  rol: Afiliación 
+  detalle: ''
+  desde: ''
+  hasta: ''
+  url: ''
+  vigencia: 
+  logo: ''
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+
+grupos_investigacion:
+- nombre: Policy and Governance Research Institute (IPOLGOB)
+  institucion: Universidad Carlos III de Madrid
+  rol: 
+  desde: '2012'
+  hasta: ''
+  url: ''
+  vigencia: 
+  logo: ''
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+
+- nombre: Líneas de investigación sobre campañas electorales en internet, representación política y asesoramiento
+    político-electoral
+  institucion: ''
+  tipo: linea
+  rol: Actividad investigadora
+  desde: ''
+  hasta: ''
+  url: ''
+  vigencia: Trayectoria académica
+  logo: ''
+  imagen: ''
+  imagen_alt: ''
+  siglas: ''
+  descripcion: ''
+  temas: []
+

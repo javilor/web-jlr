@@ -1,0 +1,607 @@
+apariciones:
+
+- medio: La Sexta Noticias
+  formato: Televisión
+  tema: 'El efecto meme detrás de los saqueos en Barcelona: muchos menores participaron en los disturbios para generar contenidos virales '
+  fecha: '2026-10-26'
+  url: https://www.lasexta.com/noticias/sociedad/efecto-meme-detras-saqueos-barcelona-muchos-menores-participaron-disturbios-generar-contenidos-virales_202610266adfaf7ca9eeee544aad8225.html
+  rol: Entrevistado
+  imagen: 'images/medios/altercadosbcn.jovenes_lasexta.png'
+  logo: 
+
+- medio: CNN en Español
+  formato: Prensa digital
+  tema: Pedro Sánchez, la crisis de vivienda y la convocatoria de elecciones
+  fecha: '2026-10-05'
+  url: https://cnnespanol.cnn.com/2026/10/05/espana/pedro-sanchez-crisis-vivienda-convocatoria-elecciones-orix
+  rol: Entrevistado
+  imagen: ''
+  logo: 'images/medios/cnn.png'
+
+- medio: El Espectador
+  formato: Prensa digital
+  tema: 'Vivienda en España: donde todos vieron una crisis, Sánchez vio una salida'
+  fecha: '2026-10-05'
+  url: https://www.elespectador.com/mundo/europa/vivienda-en-espana-la-crisis-le-sirve-a-sanchez/
+  rol: Citado
+  imagen: ''
+  logo: 'images/medios/el_espectador.png'
+
+- medio: RTVE Noticias
+  formato: Televisión
+  tema: La acampada de Sol, una protesta que evoca irremediablemente al 15M
+  fecha: '2026-09-28'
+  url: https://www.rtve.es/play/videos/telediario-1/acampada-sol-protesta-evoca-irremediablemente-15m/17244488/
+  rol: Entrevistado
+  imagen: images/medios/rtve_15M.png
+  logo: ''
+
+- medio: Semana
+  formato: Prensa digital
+  tema: 'Javier Lorenzo, profesor de la Princesa Leonor en la universidad: "No hay ninguna instrucción más allá de tratarla con normalidad para que se integre con su promoción"'
+  fecha: '2026-09-16'
+  url: https://www.semana.es/realeza/javier-lorenzo-profesor-princesa-leonor-universidad-no-hay-ninguna-instruccion-mas-alla-tratarla-normalidad-integre-promocion_2819967
+  rol: Citado
+  imagen: ''
+  logo: images/medios/logo-semana.png
+
+- medio: Marca
+  formato: Prensa digital
+  tema: 'El profesor de la UC3M, Javier Lorenzo, sobre la princesa Leonor: "Una estudiante más"'
+  fecha: '2026-09-07'
+  url: https://www.marca.com/tiramillas/sociedad/2026/09/07/profesor-uc3m-javier-lorenzo-sobre-princesa-leonor-estudiante.html
+  rol: Citado
+  imagen: ''
+  logo: images/medios/marca.png
+
+- medio: 20 minutos
+  formato: Prensa digital
+  tema: 'Javier, profesor de Ciencias Políticas de la UC3M, sobre la princesa Leonor: "Hay que tratarla como a una estudiante más"'
+  fecha: '2026-09-07'
+  url: https://www.20minutos.es/gente/javier-profesor-ciencias-politicas-uc3m-sobre-princesa-leonor-hay-que-tratarla-como-una-estudiante-mas_7033735_0.html
+  rol: Citado
+  imagen: ''
+  logo: images/medios/20_minutos.png
+
+- medio: Antena 3 - Espejo Público
+  formato: Televisión
+  tema: La Princesa Leonor "una" más en la universidad
+  fecha: '2026-09-07'
+  url: https://www.atresplayer.com/antena3/programas/espejo-publico/septiembre-2026/07-09-26-la-princesa-leonor-llega-a-la-universidad-carlos-iii-una-futura-reina-tiene-que-estar-en-contacto-con-la-calle-y-conocer-su-generacion_6a9e57fdb7d2d00007080a86/
+  rol: Entrevistado
+  imagen: images/medios/espejopublico_7sep26.png
+  logo: ''
+
+- medio: Antena 3 Noticias
+  formato: Televisión
+  tema: Leonor en la universidad, "Hay mucha expectación, aunque  no hay grandes instrucciones"
+  fecha: '2026-09-07'
+  url: https://www.atresplayer.com/antena3/noticias/noticias-de-la-manana/septiembre-2026/07-09-26-la-ultraderecha-arrasa-en-las-elecciones-de-alta-sajonia-afd-consigue-39-escanos-y-roza-la-mayoria-absoluta_6a9e576ce0dc150007839408/
+  rol: Entrevistado
+  imagen: images/medios/a3noticias_7sept26.png
+  logo: ''
+
+- medio: Antena 3 Noticias
+  formato: Televisión
+  tema: Juanma Moreno es investido como presidente gracias a un acuerdo con Vox
+  fecha: '2026-07-03'
+  url: ''
+  rol: Entrevistado
+  imagen: images/medios/a3noticias_investiduraandalucia.jpeg
+  logo: ''
+
+- medio: Antena 3 Noticias
+  formato: Televisión
+  tema: 'Presupuestos 2027: el nuevo golpe de efecto de Sánchez'
+  fecha: '2026-06-04'
+  url: ''
+  rol: Entrevistado
+  imagen: images/medios/a3noticias_presupuestos2027.jpeg
+  logo: ''
+
+- medio: Antena 3 Noticias
+  formato: Televisión
+  tema: 'Imputación de Zapatero: ¿Estamos cerca de una moción de censura?'
+  fecha: '2026-05-21'
+  url: ''
+  rol: Entrevistado
+  imagen: images/medios/a3noticias_zapatero.jpeg
+  logo: ''
+
+- medio: Agenda Pública
+  formato: Prensa digital
+  tema: La desinformación es una amenaza híbrida a la gobernanza digital y la soberanía
+  fecha: '2026-03-26'
+  url: https://agendapublica.es/noticia/20863/desinformacion-es-amenaza-hibrida-gobernanza-digital-soberania
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/agendapublica.png
+
+- medio: CNN en Español
+  formato: Prensa digital
+  tema: 'Pedro Sánchez, la guerra en Irán y Trump: el capital político'
+  fecha: '2026-03-13'
+  url: https://cnnespanol.cnn.com/2026/03/13/espana/pedro-sanchez-guerra-iran-trump-capital-politico-orix
+  rol: Entrevistado
+  imagen: ''
+  logo: 'images/medios/cnn.png'
+
+- medio: La Información Económica - 20minutos
+  formato: Prensa digital
+  tema: 'El disputado voto del agricultor: el campo gana protagonismo en el nuevo ciclo electoral'
+  fecha: '2025-12-28'
+  url: https://www.20minutos.es/lainformacion/economia-y-finanzas/disputado-voto-agricultor-campo-gana-protagonismo-nuevo-ciclo-electoral_6912566_0.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/lainformacion.jpg
+
+- medio: CNN en Español
+  formato: Prensa digital
+  tema: ¿Por qué algunos jóvenes españoles aprueban la dictadura de Francisco Franco?
+  fecha: '2025-11-22'
+  url: https://cnnespanol.cnn.com/2025/11/22/espana/jovenes-espanoles-aprueba-dictadura-francisco-franco-por-que-orix
+  rol: Entrevistado
+  imagen: ''
+  logo: 'images/medios/cnn.png'
+
+- medio: Profesionales Excepcionales
+  formato: Radio-Podcast
+  tema: Ciencia de datos, comportamiento político en redes sociales y campañas electorales digitales
+  fecha: '2025-10-28'
+  url: https://www.profesionalesexcepcionales.com/blog/emitidos-2/javier-lorenzo-rodriguez-decano-del-colegio-profesional-de-ciencia-politica-sociologia-relaciones-internacionales-y-administracion-publica-de-la-comunidad-de-madrid-151
+  rol: Entrevistado
+  imagen: images/medios/profesionalesexcepcionales2.jpg
+  logo: ''
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: Los países del G-20 se olvidan de los mayores pese a que la mitad tiene población envejecida
+  fecha: '2024-11-20'
+  url: https://www.65ymas.com/sociedad/internacional/paises-g-20-se-olvidan-mayores-pese-mitad-tiene-poblacion-envejecida_65113_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: Antena 3 Noticias
+  formato: Televisión
+  tema: 'El impacto de Taylor Swift en las elecciones: "Es un apoyo fundamental de cara a los votantes jóvenes"'
+  fecha: '2024-09-12'
+  url: ''
+  rol: Entrevistado
+  imagen: images/medios/a3noticias_taylorswift.jpeg
+  logo: ''
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Debate Trump vs Harris: la edad de los candidatos ya no es noticia'
+  fecha: '2024-09-11'
+  url: https://www.65ymas.com/sociedad/internacional/debate-trump-vs-harris-polemica-sobre-edad-ya-no-es-noticia_63102_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Indignantes titulares edadistas contra Biden: "Demasiado viejo, agónico, debilitado..."'
+  fecha: '2024-07-22'
+  url: https://www.65ymas.com/sociedad/internacional/edadismo-contra-biden-titulares-retirada-carrera-electoral-eeuu_61937_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: Biden, al borde de la retirada en la carrera electoral
+  fecha: '2024-07-19'
+  url: https://www.65ymas.com/actualidad/biden-borde-retirada-en-carrera-electoral_61892_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: Avalancha de titulares edadistas contra Biden tras el primer gran debate ante Trump
+  fecha: '2024-06-28'
+  url: https://www.65ymas.com/actualidad/avalancha-titulares-edadistas-contra-biden-primer-gran-debate-con-trump_61309_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: '¿En qué afecta que no haya Presupuestos 2024?: ayudas, impuestos y gasto en Dependencia, en el aire'
+  fecha: '2024-03-15'
+  url: https://www.65ymas.com/sociedad/politica/como-afecta-no-haya-presupuestos-2024-ayudas-impuestos-dependencia_58389_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Médicos, sobre la memoria de Biden: "Los lapsus no suponen necesariamente un problema cognitivo"'
+  fecha: '2024-02-13'
+  url: https://www.65ymas.com/actualidad/medicos-memoria-biden-lapsus-no-significa-problemas-cognitivos_57539_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Los mayores urgen a Sánchez a que desatasque sus problemas pendientes: "Estaremos vigilantes"'
+  fecha: '2023-11-17'
+  url: https://www.65ymas.com/sociedad/politica/mayores-urgen-sanchez-desatasque-problemas-pendientes-vigilantes_55062_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: La Tercera
+  formato: Prensa digital
+  tema: 'España tras el 23-J: ¿El regreso del bipartidismo?'
+  fecha: '2023-07-29'
+  url: https://www.latercera.com/la-tercera-sabado/noticia/espana-tras-el-23-j-el-regreso-del-bipartidismo/ALAUTLWELRE7XOXF7Q6KLHTGK4/
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/latercera.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Los mayores logran colocar sus preocupaciones en los programas electorales del 23J: "Es un hito"'
+  fecha: '2023-07-11'
+  url: https://www.65ymas.com/sociedad/politica/comparador-programas-electorales-23j-promesas-personas-mayores_51877_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: "65 y Más (copia en UGT)"
+  formato: "Prensa digital"
+  tema: "Mayores y expertos ponen nota a la legislatura de Sánchez: aprobado raspado gracias a las pensiones"
+  fecha: "2023-07-07"
+  url: "https://www.jubiladosugt.org/mayores-y-expertos-ponen-nota-a-la-legislatura-de-sanchez-aprobado-raspado-gracias-a-las-pensiones/"
+  rol: "Entrevistado"
+  imagen: ""
+  logo: ""
+
+- medio: El País
+  formato: Prensa digital
+  tema: Vídeo | ¿Qué impacto tiene en el 23-J el pacto PP-Vox en la Comunidad Valenciana?
+  fecha: '2023-06-14'
+  url: https://elpais.com/videos/2023-06-14/video-que-impacto-tiene-en-el-23-j-el-pacto-pp-vox-en-la-comunidad-valenciana.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/elpais.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: '23J: Las elecciones generales con más votantes sénior de la historia de España'
+  fecha: '2023-05-31'
+  url: https://www.65ymas.com/sociedad/politica/23j-elecciones-generales-con-mas-votantes-senior-historia_50879_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Avalancha de promesas para cazar el voto sénior el 28M: los partidos saben que vale oro'
+  fecha: '2023-05-24'
+  url: https://www.65ymas.com/sociedad/politica/que-proponen-partidos-28m-mayores-estas-son-medidas-estrella-cada-ccaa_50241_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'El voto de los sénior, decisivo el 28M: "Clave en Aragón, Valencia y Asturias"'
+  fecha: '2023-05-12'
+  url: https://www.65ymas.com/sociedad/politica/voto-senior-decisivo-en-28m-podrian-ser-llave-en-aragon-valencia-asturias_50219_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: Colegio Profesional de Ciencia Política y Sociología (CPS)
+  formato: Mesa redonda
+  tema: Elecciones autonómicas y municipales. ¿Qué sorpresas prevén las encuestas?
+  fecha: '2023-04-27'
+  url: https://www.youtube.com/live/aezcOm0hVPg
+  rol: Ponente
+  imagen: ''
+  logo: images/colegio/logoCPS.png
+
+- medio: Antena 3 - Espejo Público
+  formato: Televisión
+  tema: ¿Está desapareciendo la clase media en España? Un profesor de ciencias políticas tiene la respuesta
+  fecha: '2022-12-29'
+  url: https://www.antena3.com/programas/espejo-publico/esta-desapareciendo-clase-media-espana-profesor-ciencias-politicas-tiene-respuesta_2022122963ad6543a85ad50001ad7d04.html
+  rol: Entrevistado
+  imagen: images/medios/espejopublico_clasemedia.png
+  logo: ''
+
+- medio: The Conversation
+  formato: Prensa digital
+  tema: Por qué debemos aprender a gestionar los desacuerdos morales en los medios digitales
+  fecha: '2022-11-13'
+  url: https://theconversation.com/por-que-debemos-aprender-a-gestionar-los-desacuerdos-morales-en-los-medios-digitales-191682
+  rol: Autor
+  imagen: ''
+  logo: images/medios/theconversation.png
+
+- medio: Público
+  formato: Prensa digital
+  tema: 'La serie documental de Pedro Sánchez: ¿oportuna u oportunista?'
+  fecha: '2022-09-30'
+  url: https://www.publico.es/culturas/serie-documental-pedro-sanchez-oportuna-u-oportunista.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/publico.jpg
+
+- medio: ABC
+  formato: Prensa digital
+  tema: Asociar salud mental y matanzas, coartada de los defensores de las armas en EE.UU.
+  fecha: '2022-07-06'
+  url: https://www.abc.es/internacional/abci-asociar-salud-mental-y-matanzas-coartada-defensores-armas-eeuu-202206050338_noticia.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/abc.png
+
+- medio: El Periódico
+  formato: Prensa digital
+  tema: 'El mito de los filtros burbuja: las redes sociales nos acercan a quienes piensan diferente'
+  fecha: '2022-06-23'
+  url: https://www.elperiodico.com/es/entre-todos/20220623/mito-filtros-burbuja-redes-sociales-13921814
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/elperiodico.jpg
+
+- medio: COPE
+  formato: Radio-Podcast
+  tema: '¿Habrá adelanto electoral en Andalucía y Castilla y León?: "El PP tiene mucho que aprovechar"'
+  fecha: '2021-09-23'
+  url: https://www.cope.es/actualidad/espana/noticias/politologo-javier-lorenzo-sobre-los-posibles-adelantos-electorales-tiene-mucho-que-aprovechar-20210923_1516795
+  rol: Entrevistado
+  imagen: images/medios/cope.jpg
+  logo: images/medios/cope.jpg
+
+- medio: Cadena SER
+  formato: Radio-Podcast
+  tema: 'Debate sobre urbanismo: ¿determina el lugar donde vivimos nuestra ideología?'
+  fecha: '2021-05-26'
+  url: https://cadenaser.com/emisora/2021/05/26/radio_madrid/1622038629_802640.html
+  rol: Entrevistado
+  imagen: images/medios/cadenaser.jpg
+  logo: images/medios/cadenaser.jpg
+
+- medio: El País
+  formato: Prensa digital
+  tema: Rendir cuentas para transformar y renovar España
+  fecha: '2021-05-10'
+  url: https://elpais.com/opinion/2021-05-10/rendir-cuentas-para-transformar-y-renovar-espana.html
+  rol: Citado
+  imagen: ''
+  logo: images/medios/elpais.png
+
+- medio: Público
+  formato: Prensa digital
+  tema: 'Retrato robot del votante madrileño: así es como vota tu vecino'
+  fecha: '2021-05-01'
+  url: https://www.publico.es/politica/retrato-robot-votante-madrileno-asi-vota-vecino.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/publico.jpg
+
+- medio: Público
+  formato: Prensa digital
+  tema: ¿Votar desde el sofá? La pandemia puede ser una oportunidad de oro para el sufragio por internet
+  fecha: '2021-04-29'
+  url: https://www.publico.es/actualidad/votar-sofa-pandemia-puede-oportunidad-oro-sufragio-internet.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/publico.jpg
+
+- medio: Público
+  formato: Prensa digital
+  tema: Así se vota en los municipios de la Comunidad de Madrid y los distritos de la capital
+  fecha: '2021-04-28'
+  url: https://www.publico.es/politica/asi-vota-municipios-comunidad-madrid-distritos-capital.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/publico.jpg
+
+- medio: elDiario.es
+  formato: Prensa digital
+  tema: El fichaje de Cantó enfrenta a Ayuso con la dirección de Casado y queda en el aire por las dudas sobre su empadronamiento
+  fecha: '2021-03-26'
+  url: https://www.eldiario.es/madrid/fichaje-canto-enfrenta-ayuso-direccion-casado-queda-aire-dudas-empadronamiento_1_7347729.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/eldiarioes.jpg
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Elecciones 14F: El auge de los indecisos convierte en decisivo el voto de los mayores catalanes'
+  fecha: '2021-02-04'
+  url: https://www.65ymas.com/sociedad/politica/elecciones-cataluna-14f-auge-indecisos-voto-mayor-decisivo_23934_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: La Vanguardia
+  formato: Prensa digital
+  tema: Los nueve expertos en los que se ha apoyado Sánchez para avalar su rendición de cuentas
+  fecha: '2020-12-29'
+  url: https://www.lavanguardia.com/politica/20201229/6154950/nueve-expertos-apoyado-sanchez-avalar-rendicion-cuentas.html
+  rol: Citado
+  imagen: ''
+  logo: images/medios/lavanguardia.jpg
+
+- medio: El País
+  formato: Prensa digital
+  tema: Sánchez presentará el martes un informe de rendición de cuentas avalado por expertos
+  fecha: '2020-12-23'
+  url: https://elpais.com/espana/2020-12-23/sanchez-presentara-el-martes-un-informe-de-rendicion-de-cuentas-avalado-por-expertos.html
+  rol: Citado
+  imagen: ''
+  logo: images/medios/elpais.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Elecciones EEUU: La moderación y la experiencia, claves del éxito de Biden entre el electorado mayor'
+  fecha: '2020-11-17'
+  url: https://www.65ymas.com/sociedad/internacional/elecciones-eeuu-claves-exito-biden-entre-electorado-mayor_21314_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: RTVE Noticias
+  formato: Televisión
+  tema: Trump va a seguir dando la batalla legal. Va a intentar mantener la tensión hasta el final
+  fecha: '2020-11-09'
+  url: https://x.com/rtvenoticias/status/1325854414645628931?s=46&t=NxbAot7V9zXp89nDxf7elA
+  rol: Entrevistado
+  imagen: images/medios/rtve_trump.jpg
+  logo: ''
+
+- medio: El País
+  formato: Prensa digital
+  tema: Las razones por las que España actúa más tarde que sus vecinos para frenar al coronavirus
+  fecha: '2020-11-07'
+  url: https://elpais.com/sociedad/2020-11-07/las-razones-por-las-que-espana-actua-mas-tarde-que-sus-vecinos-para-frenar-al-coronavirus.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/elpais.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: '¿Trump o Biden?: Los jubilados podrían decidir la victoria en las elecciones de EEUU'
+  fecha: '2020-11-05'
+  url: https://www.65ymas.com/sociedad/internacional/elecciones-eeuu-que-votan-mayores_21063_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+  
+- medio: "65 y más"
+  formato: "Prensa digital"
+  tema: "Elecciones 12J: la continuidad de Feijóo y Urkullu, en manos de los mayores"
+  fecha: "2020-07-10"
+  url: "https://www.65ymas.com/sociedad/politica/elecciones-12j-continuidad-feijoo-urkullu-en-manos-mayores_17067_102.html"
+  rol: "Entrevistado"
+  imagen: ""
+  logo: "images/medios/65ymas.png"
+
+- medio: La Sexta Noticias
+  formato: Televisión
+  tema: 'Fuga de anunciantes de Facebook: más de 160 empresas le retiran su publicidad por el contenido de odio'
+  fecha: '2020-06-30'
+  url: https://www.lasexta.com/noticias/economia/fuga-de-anunciantes-de-facebook-mas-de-160-empresas-le-retiran-su-publicidad-por-el-contenido-de-odio_202006305efb481df9cab9000179609c.html
+  rol: Entrevistado
+  imagen: images/medios/lasexta_facebook.png
+  logo: ''
+
+- medio: Cuarto Poder
+  formato: Prensa digital
+  tema: 'El poli bueno y el poli malo: la estrategia política que abunda en el Congreso y falta en Madrid'
+  fecha: '2020-06-22'
+  url: https://cuartopoder.es/espana/2020/06/22/el-poli-bueno-y-el-poli-malo-la-estrategia-politica-que-abunda-en-el-congreso-y-falta-en-madrid/
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/cuartopoder.png
+
+- medio: Agenda Pública
+  formato: Prensa digital
+  tema: ¿Cómo serán la política y la sociedad tras el coronavirus? (con Piotr Zagórski)
+  fecha: '2020-06-17'
+  url: https://agendapublica.es/noticia/16961/seran-politica-sociedad-tras-coronavirus
+  rol: Autor
+  imagen: ''
+  logo: images/medios/agendapublica.png
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Elecciones 10N: ¿A quién han votado los mayores?'
+  fecha: '2019-11-12'
+  url: https://www.65ymas.com/sociedad/politica/elecciones-10n-a-votaron-mayores_10249_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+  
+- medio: "Cuarto Poder"
+  formato: "Prensa digital"
+  tema: "Por qué votamos a diputados que ni siquiera conocemos"
+  fecha: "2019-11-07"
+  url: "https://cuartopoder.es/espana/2019/11/07/por-que-votamos-a-diputados-que-ni-siquiera-conocemos/index.html"
+  rol: "Entrevistado"
+  imagen: ""
+  logo: "images/medios/cuartopoder.png"
+
+- medio: Cinco Días
+  formato: Prensa digital
+  tema: Cuando un alto ejecutivo se desnuda en las redes sociales
+  fecha: '2019-07-10'
+  url: https://cincodias.elpais.com/cincodias/2019/07/10/fortunas/1562786055_726164.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/cincodias.jpg
+
+- medio: La Razón
+  formato: Prensa digital
+  tema: 'Candidatos a la comunidad: por sus gestos les conoceréis'
+  fecha: '2019-05-15'
+  url: https://www.larazon.es/local/madrid/candidatos-a-la-comunidad-por-sus-gestos-les-conocereis-KL23398929/
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/larazon.jpg
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: ¿A qué partidos han votado los mayores?
+  fecha: '2019-05-02'
+  url: https://www.65ymas.com/sociedad/a-que-partidos-han-votado-los-mayores_3162_102.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/65ymas.png
+
+- medio: elDiario.es
+  formato: Prensa digital
+  tema: El PP vota tras una campaña sin debates ni propuestas, marcada por los ataques entre Santamaría, Cospedal y Casado
+  fecha: '2018-07-04'
+  url: https://www.eldiario.es/politica/primarias-pp-personalista-propuestas-candidatos_1_2042012.html
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/eldiarioes.jpg
+
+- medio: ElPlural.com
+  formato: Prensa digital
+  tema: Hay una movilidad sugerida por la falta de expectativas personales
+  fecha: '2018-04-27'
+  url: https://www.elplural.com/sociedad/hay-una-movilidad-sugerida-por-la-falta-de-expectativas-personales_127025102
+  rol: Citado
+  imagen: ""
+  logo: images/medios/elplural.jpg
+
+- medio: madri+d / UC3M
+  formato: Prensa digital
+  tema: La cultura científica hace mejores ciudadanos y aumenta el nivel de exigencia sobre nuestros políticos (Noche Europea de los Investigadores 2017, con Javier Polavieja)
+  fecha: '2017-09-15'
+  url: https://www.madrimasd.org/cultura-cientifica-hace-mejores-ciudadanos-aumenta-nivel-exigencia-sobre-nuestros-politicos?lan=en
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/logo_madrimasd_0.png
+
+- medio: 20minutos
+  formato: Prensa digital
+  tema: ¿A quién pertenecen las ILP? Las iniciativas ciudadanas quedan a merced de los partidos
+  fecha: '2013-04-18'
+  url: https://www.20minutos.es/noticia/1728932/0/congreso/ilp/dacion-en-pago/?utm_source=chatgpt.com
+  rol: Entrevistado
+  imagen: ''
+  logo: images/medios/20_minutos.png
+
+
+- medio: "Els Blogs d’en Jaume Satorra (copia)"
+  formato: "Prensa digital"
+  tema: "Aznar ya se parece a su caricatura"
+  fecha: "2010-02-20"
+  url: "https://jaumesatorra.wordpress.com/2010/02/20/aznar-ya-se-parece-a-su-caricatura/"
+  rol: "Citado"
+  imagen: ""
+  logo: ""
+
+prensa: []

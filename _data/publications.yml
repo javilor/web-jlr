@@ -1,0 +1,856 @@
+- type: informe
+  title: 'Desacuerdos en contextos digitales: variedades, causas y posibles intervenciones'
+  subtitle: ''
+  year: 2024
+  publisher: 'Digimorals; Universidad Carlos III de Madrid'
+  authors:
+  - name: Antonio Gaitán Torres
+    orcid: 'https://orcid.org/0000-0001-6684-4255'
+  - name: María Luengo Cruz
+    orcid: ''
+  - name: Hugo Viciana Asensio
+    orcid: 'https://orcid.org/0000-0002-4569-3635'
+  - name: Francisco Seoane Pérez
+    orcid: 'https://orcid.org/0000-0002-4680-558X'
+  - name: Teresa Gil López
+    orcid: 'https://orcid.org/0000-0002-6376-0424'
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Daniel Barbarrusa
+    orcid: 'https://orcid.org/0000-0001-7537-8057'
+  - name: Gonzalo Velasco Arias
+    orcid: 'https://orcid.org/0000-0002-9584-5051'
+  - name: Fernando Broncano Rodríguez
+    orcid: 'https://orcid.org/0000-0001-8316-8885'
+  - name: Gabriela Müggemburg y Rodríguez Vigil
+    orcid: ''
+  abstract: 'Informe sobre las variedades y causas de los desacuerdos en entornos digitales, sus dinámicas de polarización y posibles intervenciones para reducir sus efectos negativos.'
+  categories:
+  - Polarización
+  - Redes sociales
+  - TIC y democracia digital
+  pdf: https://hdl.handle.net/10016/48463 
+  replication: ''
+  bibtex: "@techreport{gaitan2024desacuerdos,\n  title = {Desacuerdos en contextos digitales: variedades, causas y posibles intervenciones},\n  author = {Gaitán Torres, Antonio and Luengo Cruz, María and Viciana Asensio, Hugo and Seoane Pérez, Francisco and Gil López, Teresa and Lorenzo Rodríguez, Javier and Barbarrusa, Daniel and Velasco Arias, Gonzalo and Broncano Rodríguez, Fernando and Müggemburg y Rodríguez Vigil, Gabriela},\n  editor = {Gaitán Torres, Antonio and Luengo Cruz, María},\n  institution = {Digimorals; Universidad Carlos III de Madrid},\n  year = {2024}\n}"
+
+- type: articulo
+  title: A Virtuous Cycle? Migrant Integration Policies, Attitudes toward Immigration, and Populist Radical Right Voting in Europe
+  subtitle: ''
+  year: 2024
+  publisher: International Journal of Comparative Sociology
+  authors:
+  - name: Piotr Zagórski
+    orcid: ''
+  - name: Laura Díaz Chorne
+    orcid: 0000-0001-9455-7843
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Migración
+  pdf: https://doi.org/10.1177/00207152241249964
+  replication: ''
+  bibtex: "@article{zagorski2024a,\n  title     = {A Virtuous Cycle? Migrant Integration Policies, Attitudes toward Immigration, and Populist Radical Right Voting in Europe},\n  author    = {Zagórski, Piotr and Díaz Chorne, Laura and Lorenzo Rodríguez, Javier},\n  year      = {2024},\n  journal   = {International Journal of Comparative Sociology}\n}\n"
+  doi: 10.1177/00207152241249964
+
+- type: capitulo
+  title: 'Twitter and Affective Polarisation: Following Political Leaders in Spain'
+  subtitle: ''
+  year: 2023
+  publisher: 'Routledge'
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Mariano Torcal
+    orcid: 0000-0002-0060-1522
+  abstract: 'The present study addresses the effect of the discourse of elites on Twitter on citizens’ affective polarisation through a quasi-experiment that was embedded in a survey panel. Participants were invited to follow one of the Twitter accounts of nine candidates from the main political parties during the 2019 European Parliament electoral campaign in Spain. Experiment compliance among participants was confirmed using web-tracking data (passive metre). The results show that exposure to candidates’ Twitter accounts by self-selection does not increase affective polarisation. Although high levels of polarisation might contribute to building echo chambers, the polarising content contained in the partisan Twitter accounts has no effect on increasing affective polarisation, even among those who strongly identify with such parties. This finding confirms the so-called limited media effect hypothesis for social media.'
+  categories:
+  - Polarización
+  - Redes sociales
+  pdf: 'Twitter and Affective Polarisation: Following Political Leaders in Spain'
+  replication: ''
+  bibtex: |
+    @article{Lorenzo-Rodríguez02012022,
+    author = {Javier Lorenzo-Rodríguez and Mariano Torcal},
+    title = {Twitter and Affective Polarisation: Following Political Leaders in Spain},
+    journal = {South European Society and Politics},
+    volume = {27},
+    number = {1},
+    pages = {97--123},
+    year = {2022},
+    publisher = {Routledge},
+    doi = {10.1080/13608746.2022.2047554},
+    URL = {https://doi.org/10.1080/13608746.2022.2047554},
+    eprint = {https://doi.org/10.1080/13608746.2022.2047554}
+    }
+
+
+- type: articulo
+  title: Construyendo Bloques. La Promiscuidad Política Online en Tiempos de Polarización en España
+  subtitle: ''
+  year: 2022
+  publisher: Revista Española de Investigaciones Sociológicas (vol. 178)
+  authors:
+  - name: Amuitz Garmendia Madariaga
+    orcid: 0000-0003-2756-292X
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Pedro Riera
+    orcid: 0000-0001-5315-0350
+  abstract: ''
+  categories:
+  - Polarización
+  - Redes sociales
+  pdf: https://doi.org/10.5477/cis/reis.178.61
+  replication: ''
+  bibtex: "@article{garmendia2022construyendo,\n  title   = {Construyendo Bloques. La Promiscuidad Política Online en Tiempos de Polarización en España},\n  author  = {Garmendia Madariaga, Amuitz and Lorenzo Rodríguez, Javier and Riera, Pedro},\n  year    = {2022},\n  journal = {Revista Española de Investigaciones Sociológicas (vol. 178)},\n  pages   = {61-79},\n  issn    = {https://doi.org/10.5}\n}\n"
+  doi: 10.5477/cis/reis.178.61
+
+- type: articulo
+  title: 'Twitter and Affective Polarisation: Following Political Leaders in Spain'
+  subtitle: ''
+  year: 2022
+  publisher: South European Society and Politics (vol. 27)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Mariano Torcal
+    orcid: 0000-0002-0060-1522
+  abstract: ''
+  categories:
+  - Polarización
+  - Redes sociales
+  pdf: https://doi.org/10.1080/13608746.2022.2047554
+  replication: ''
+  bibtex: "@article{lorenzo2022twitter,\n  title   = {Twitter and Affective Polarisation: Following Political Leaders in Spain},\n  author  = {Lorenzo Rodríguez, Javier and Torcal, Mariano},\n  year    = {2022},\n  journal = {South European Society and Politics (vol. 27)},\n  pages   = {97-123},\n  issn    = {https://doi.org/10.1}\n}\n"
+  doi: 10.1080/13608746.2022.2047554
+
+- type: articulo
+  title: Internationalisation (at Home) of the Non-Mobile Youth in Europe outside Formal Education
+  subtitle: ''
+  year: 2021
+  publisher: MIS Working Papers (vol. 16)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Birte Nienaber
+    orcid: 0000-0002-9516-3915
+  - name: Celia Díaz Catalán
+    orcid: 0000-0002-9659-6886
+  - name: Emilia Kmiotek-Meier
+    orcid: 0000-0002-1838-4781
+  - name: Laura Díaz Chorne
+    orcid: 0000-0001-9455-7843
+  - name: Volha Vysotskaya
+    orcid: 0000-0003-1302-0724
+  abstract: ''
+  categories:
+  - Juventud
+  pdf: https://orbilu.uni.lu/handle/10993/47620?locale=en
+  replication: ''
+  bibtex: "@article{lorenzo2021internationalisation,\n  title   = {Internationalisation (at Home) of the Non-Mobile Youth in Europe outside Formal Education},\n  author  = {Lorenzo Rodríguez, Javier and Nienaber, Birte and Díaz Catalán, Celia and Kmiotek-Meier, Emilia and Díaz Chorne, Laura and Vysotskaya, Volha},\n  year    = {2021},\n  journal = {MIS Working Papers (vol. 16)},\n  pages   = {1-24}\n}\n"
+  official_url: https://orbilu.uni.lu/handle/10993/47620?locale=en
+  online_status: fuente institucional localizada
+
+- type: capitulo
+  title: El Sistema Político de Hungría, en Sistemas Políticos en Europa (3.ª ed. actualizada)
+  subtitle: ''
+  year: 2021
+  publisher: Tirant Lo Blanch
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Sistemas políticos comparados
+  pdf: https://www.jgpa.es/documents/11156/481836/003.024.pdf/6594735d-e3cc-4c16-83c7-fd51136232f0?version=1.0
+  replication: ''
+  bibtex: "@incollection{lorenzo2021el,\n  title     = {El Sistema Político de Hungría, en Sistemas Políticos en Europa (3.ª ed. actualizada)},\n  author    = {Lorenzo Rodríguez, Javier},\n  year      = {2021},\n  publisher = {Tirant Lo Blanch},\n  pages     = {337-361},\n  isbn      = {978-8413977003}\n}\n"
+  official_pdf: https://www.jgpa.es/documents/11156/481836/003.024.pdf/6594735d-e3cc-4c16-83c7-fd51136232f0?version=1.0
+  online_status: fuente institucional localizada; verificar correspondencia de edición antes de publicar
+
+- type: informe
+  title: 'Migrant and Refugee Integration Policies at Local Level: Antwerp, Bologna, Hamburg and Madrid. Migration Challenges for MICADO'
+  subtitle: ''
+  year: 2021
+  publisher: ''
+  authors:
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Laura Díaz Chorne
+    orcid: 0000-0001-9455-7843
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Migración
+  pdf: ''
+  replication: ''
+  bibtex: "@techreport{moreno2021migrant,\n  title     = {Migrant and Refugee Integration Policies at Local Level: Antwerp, Bologna, Hamburg and Madrid. Migration Challenges for MICADO},\n  author    = {Navarrete Moreno, Lorenzo and Díaz Chorne, Laura and Lorenzo Rodríguez, Javier},\n  year      = {2021}\n}\n"
+
+- type: informe
+  title: Logbook and Concept Convergence Kit for Developing an ICT Solution to Migrant Integration (MICADO Deliverable D7.9)
+  subtitle: ''
+  year: 2021
+  publisher: ''
+  authors:
+  - name: Piotr Zagórski
+    orcid: 0000-0002-6086-0470
+  - name: Hanne Apers
+    orcid: 0000-0001-6371-2425
+  - name: Laura Díaz Chorne
+    orcid: 0000-0001-9455-7843
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Migración
+  - TIC y democracia digital
+  pdf: ''
+  replication: ''
+  bibtex: "@techreport{zagorski2021logbook,\n  title     = {Logbook and Concept Convergence Kit for Developing an ICT Solution to Migrant Integration (MICADO Deliverable D7.9)},\n  author    = {Zagórski, Piotr and Apers, Hanne and Díaz Chorne, Laura and Lorenzo Rodríguez, Javier},\n  year      = {2021}\n}"
+- type: articulo
+  title: 'Is the Taking Part that Counts: Inequalities and Simultaneous Youth Transnational Engagement from Six European Countries'
+  subtitle: ''
+  year: 2019
+  publisher: Migration Letters (vol. 16(1))
+  authors:
+  - name: Laura Díaz Chorne
+    orcid: 0000-0001-9455-7843
+  - name: Víctor Suárez-Lledó
+    orcid: ''
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Juventud
+  pdf: https://doi.org/10.59670/ml.v16i1.628
+  replication: ''
+  bibtex: "@article{diaz2019is,\n  title   = {Is the Taking Part that Counts: Inequalities and Simultaneous Youth Transnational Engagement from Six European Countries},\n  author  = {Díaz Chorne, Laura and Suárez-Lledó, Víctor and Lorenzo Rodríguez, Javier},\n  year    = {2019},\n  journal = {Migration Letters (vol. 16(1))},\n  pages   = {73-91},\n  issn    = {1741-8984}\n}\n"
+  doi: 10.59670/ml.v16i1.628
+
+- type: capitulo
+  title: 'Anuario AC/E de Cultura Digital 2019. Tendencias en el Consumo de Información y Medios en la Industria Cultural: Las Fake News y los Nuevos Públicos'
+  subtitle: ''
+  year: 2019
+  publisher: Anuario AC/E
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - TIC y democracia digital
+  pdf: https://www.accioncultural.es/es/anuario-ace-de-cultura-digital-2019
+  replication: ''
+  bibtex: "@incollection{lorenzo2019anuario,\n  title     = {Anuario AC/E de Cultura Digital 2019. Tendencias en el Consumo de Información y Medios en la Industria Cultural: Las Fake News y los Nuevos Públicos},\n  author    = {Lorenzo Rodríguez, Javier},\n  year      = {2019},\n  publisher = {Anuario AC/E},\n  pages     = {68-87}\n}\n"
+  official_url: https://www.accioncultural.es/es/anuario-ace-de-cultura-digital-2019
+  online_status: fuente institucional localizada
+
+- type: articulo
+  title: International Youth Mobility in Eastern and Western Europe. The Case of the Erasmus Program
+  subtitle: ''
+  year: 2018
+  publisher: Migration Letters (vol. 16)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Laura Díaz Chorne
+    orcid: 0000-0001-9455-7843
+  - name: Lipták Dabasi-Halász
+    orcid: ''
+  - name: Julia Kiss
+    orcid: ''
+  - name: Ioanna Manafi
+    orcid: ''
+  - name: D. Marinescu
+    orcid: ''
+  - name: Mónica Román
+    orcid: ''
+  abstract: ''
+  categories:
+  - Migración
+  - Juventud
+  pdf: https://doi.org/10.59670/ml.v16i1.626
+  replication: ''
+  bibtex: "@article{lorenzo2021international,\n  title   = {International Youth Mobility in Eastern and Western Europe. The Case of the Erasmus Program},\n  author  = {Lorenzo Rodríguez, Javier and Díaz Chorne, Laura and Dabasi-Halász, Lipták and Kiss, Julia and Manafi, Ioanna and Marinescu, D. and Román, Mónica},\n  year    = {2021},\n  journal = {Migration Letters (vol. 16)},\n  pages   = {61-72},\n  issn    = {10.33182/ml.v16i1.62}\n}\n"
+  doi: 10.59670/ml.v16i1.626
+
+- type: libro
+  title: Mapping Mobility - Pathways, Institutions and Structural Effects of Youth Mobility. Descriptive Analysis
+  subtitle: ''
+  year: 2018
+  publisher: SSOAR
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Celia Díaz Catalán
+    orcid: 0000-0002-9659-6886
+  - name: Laura Díaz Chorne
+    orcid: 0000-0001-9455-7843
+  - name: Víctor Suárez-Lledó
+    orcid: ''
+  - name: Víctor Araiz
+    orcid: ''
+  - name: Elisabet Pallarés
+    orcid: ''
+  abstract: ''
+  categories:
+  - Migración
+  - Juventud
+  pdf: https://nbn-resolving.org/urn:nbn:de:0168-ssoar-56954-5
+  replication: ''
+  bibtex: "@book{lorenzo2018mapping,\n  title     = {Mapping Mobility - Pathways, Institutions and Structural Effects of Youth Mobility. Descriptive Analysis},\n  author    = {Lorenzo Rodríguez, Javier and Navarrete Moreno, Lorenzo and Díaz Catalán, Celia and Díaz Chorne, Laura and Suárez-Lledó, Víctor and Araiz, Víctor and Pallarés, Elisabet},\n  year      = {2018},\n  publisher = {SSOAR},\n  isbn      = {https://nbn-resolvin/}\n}\n"
+  official_pdf: https://cordis.europa.eu/project/id/649263
+  online_status: fuente institucional localizada
+
+- type: capitulo
+  title: 'US President Elections in Social Media. Seizing the Populist Rhetorical Toolkit: A Comparative Analysis of Trump and Clinton''s Discourse on Twitter during the 2016 U.S. Presidential Campaign'
+  subtitle: ''
+  year: 2018
+  publisher: Routledge
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Francisco Seoane Pérez
+    orcid: 0000-0002-4680-558X
+  - name: Irene Asiaín Román
+    orcid: ''
+  abstract: ''
+  categories:
+  - Redes sociales
+  - Elecciones
+  pdf: ''
+  replication: ''
+  bibtex: "@incollection{lorenzo2018us,\n  title     = {US President Elections in Social Media. Seizing the Populist Rhetorical Toolkit: A Comparative Analysis of Trump and Clinton's Discourse on Twitter during the 2016 U.S. Presidential Campaign},\n  author    = {Lorenzo Rodríguez, Javier and Seoane Pérez, Francisco and Asiaín Román, Irene},\n  year      = {2018},\n  publisher = {Routledge},\n  pages     = {11-32},\n  isbn      = {978-1351038782}\n}\n"
+
+- type: capitulo
+  title: Campaña Electoral Express. ¿Era Necesario?, en Elecciones Constitucionales de 314 Días con el Gobierno en Funciones
+  subtitle: ''
+  year: 2018
+  publisher: Tirant Lo Blanch
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Elecciones
+  - Sistemas políticos comparados
+  pdf: ''
+  replication: ''
+  bibtex: "@incollection{lorenzo2018campaa,\n  title     = {Campaña Electoral \"Express\". ¿Era Necesario?, en Elecciones Constitucionales de 314 Días con el Gobierno en Funciones},\n  author    = {Lorenzo Rodríguez, Javier},\n  year      = {2018},\n  publisher = {Tirant Lo Blanch},\n  pages     = {341-352},\n  isbn      = {978-8491690276}\n}\n"
+
+- type: articulo
+  title: Going Public against Institutional Constraints? Analyzing the Online Presence Intensity of 2014 European Parliament Election Candidates
+  subtitle: ''
+  year: 2016
+  publisher: European Union Politics (vol. 17)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Amuitz Garmendia Madariaga
+    orcid: 0000-0003-2756-292X
+  abstract: ''
+  categories:
+  - Redes sociales
+  - Elecciones
+  pdf: https://doi.org/10.1177/1465116515618252
+  replication: ''
+  bibtex: "@article{lorenzo2016going,\n  title   = {Going Public against Institutional Constraints? Analyzing the Online Presence Intensity of 2014 European Parliament Election Candidates},\n  author  = {Lorenzo Rodríguez, Javier and Garmendia Madariaga, Amuitz},\n  year    = {2016},\n  journal = {European Union Politics (vol. 17)},\n  pages   = {303-323},\n  issn    = {14651165}\n}\n"
+  doi: 10.1177/1465116515618252
+
+- type: capitulo
+  title: 'Las Estrategias de Comunicación de los Candidatos en Campaña. Las Elecciones al Parlamento Europeo de 2009, en Comunicación Política: Nuevas Dinámicas y Ciudadanía Permanente'
+  subtitle: ''
+  year: 2016
+  publisher: Tirant Lo Blanch
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Comunicación política
+  - Elecciones
+  pdf: ''
+  replication: ''
+  bibtex: "@incollection{lorenzo2016las,\n  title     = {Las Estrategias de Comunicación de los Candidatos en Campaña. Las Elecciones al Parlamento Europeo de 2009, en Comunicación Política: Nuevas Dinámicas y Ciudadanía Permanente},\n  author    = {Lorenzo Rodríguez, Javier},\n  year      = {2016},\n  publisher = {Tirant Lo Blanch},\n  pages     = {397-414},\n  isbn      = {978-84-309-6890-9}\n}\n"
+
+- type: articulo
+  title: Las Estrategias en la Red de los Partidos en las Elecciones Europeas de 2014. ¿Un Nicho para los Partidos Niche?
+  subtitle: ''
+  year: 2015
+  publisher: Estudios de Progreso (vol. 84)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Amuitz Garmendia Madariaga
+    orcid: 0000-0003-2756-292X
+  abstract: ''
+  categories:
+  - Elecciones
+  - Partidos políticos
+  pdf: https://fundacionalternativas.org/publicaciones/las-estrategias-en-la-red-de-los-partidos-en-las-elecciones-europeas-de-2014-un-nicho-para-los-partidos-niche/
+  replication: ''
+  bibtex: "@article{lorenzo2015las,\n  title   = {Las Estrategias en la Red de los Partidos en las Elecciones Europeas de 2014. ¿Un Nicho para los Partidos Niche?},\n  author  = {Lorenzo Rodríguez, Javier and Garmendia Madariaga, Amuitz},\n  year    = {2015},\n  journal = {Estudios de Progreso (vol. 84)},\n  pages   = {1-43},\n  issn    = {978-84-92957-54-5}\n}\n"
+  official_url: https://fundacionalternativas.org/publicaciones/las-estrategias-en-la-red-de-los-partidos-en-las-elecciones-europeas-de-2014-un-nicho-para-los-partidos-niche/
+  online_status: fuente institucional localizada
+
+- type: capitulo
+  title: Gobierno, Formación de Gobierno en las CCAA y en la Administración Local, en Fundamentos de Ciencia Política y de la Administración
+  subtitle: ''
+  year: 2015
+  publisher: Tecnos
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Sistemas políticos comparados
+  pdf: ''
+  replication: ''
+  bibtex: "@incollection{lorenzo2015gobierno,\n  title     = {Gobierno, Formación de Gobierno en las CCAA y en la Administración Local, en Fundamentos de Ciencia Política y de la Administración},\n  author    = {Lorenzo Rodríguez, Javier},\n  year      = {2015},\n  publisher = {Tecnos},\n  pages     = {381-412},\n  isbn      = {843096603X}\n}\n"
+
+- type: capitulo
+  title: The Informational Paradigm and the Modern State. Challenges to Representative Democracy. A European Perspective
+  subtitle: ''
+  year: 2015
+  publisher: Peter Lang
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - TIC y democracia digital
+  pdf: ''
+  replication: ''
+  bibtex: "@incollection{lorenzo2015the,\n  title     = {The Informational Paradigm and the Modern State. Challenges to Representative Democracy. A European Perspective},\n  author    = {Lorenzo Rodríguez, Javier},\n  year      = {2015},\n  publisher = {Peter Lang},\n  pages     = {113-128},\n  isbn      = {978-36-316-5231-2}\n}\n"
+
+- type: articulo
+  title: 'Information and Communication Technologies in Electoral Processes: How Do They Help Voters Abroad?'
+  subtitle: ''
+  year: 2014
+  publisher: Polish Political Science Review
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Comunicación política
+  - Elecciones
+  pdf: 'https://doi.org/10.1515/ppsr-2015-0010'
+  replication: ''
+  bibtex: "@article{lorenzo2014information,\n  title   = {Information and Communication Technologies in Electoral Processes: How Do They Help Voters Abroad?},\n  author  = {Lorenzo Rodríguez, Javier},\n  year    = {2014},\n  journal = {Polish Political Science Review},\n  pages   = {21-39},\n  issn    = {2353-3773}\n}\n"
+
+- type: libro
+  title: 'Balance y Futuro de la Migración de los Jóvenes Españoles: Movilidad, Migración y Retorno'
+  subtitle: ''
+  year: 2014
+  publisher: Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Laura Díaz Chorne
+    orcid: 0000-0001-9455-7843
+  - name: Cristina Cuenca García
+    orcid: 0000-0002-8591-6856
+  - name: Celia Díaz Catalán
+    orcid: 0000-0002-9659-6886
+  abstract: ''
+  categories:
+  - Migración
+  - Juventud
+  pdf: https://www.injuve.es/node/72645/printable/print
+  replication: ''
+  bibtex: "@book{lorenzo2019balance,\n  title     = {Balance y Futuro de la Migración de los Jóvenes Españoles: Movilidad, Migración y Retorno},\n  author    = {Lorenzo Rodríguez, Javier and Navarrete Moreno, Lorenzo and Díaz Chorne, Laura and Cuenca García, Cristina and Díaz Catalán, Celia},\n  year      = {2019},\n  publisher = {Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales},\n  isbn      = {NIPO: 684-18-025-7}\n}\n"
+  official_url: https://www.injuve.es/node/72645/printable/print
+  online_status: fuente institucional localizada
+
+- type: libro
+  title: La Emigración de los Jóvenes Españoles en el Contexto de la Crisis. Análisis y Datos de un Fenómeno Difícil de Cuantificar
+  subtitle: ''
+  year: 2014
+  publisher: Instituto de Juventud (INJUVE)
+  authors:
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Cristina Cuenca García
+    orcid: 0000-0002-8591-6856
+  - name: Celia Díaz Catalán
+    orcid: 0000-0002-9659-6886
+  - name: Pablo Arcadio Flores-Vidal
+    orcid: 0000-0002-3936-1159
+  - name: Laura Díaz Chorne
+    orcid: 0000-0001-9455-7843
+  abstract: ''
+  categories:
+  - Migración
+  - Juventud
+  pdf: https://www.injuve.es/sites/default/files/adjuntos/2019/05/emigracion_jovenes_2014.pdf
+  replication: ''
+  bibtex: "@book{navarrete2014la,\n  title     = {La Emigración de los Jóvenes Españoles en el Contexto de la Crisis. Análisis y Datos de un Fenómeno Difícil de Cuantificar},\n  author    = {Navarrete Moreno, Lorenzo and Lorenzo Rodríguez, Javier and Cuenca García, Cristina and Díaz Catalán, Celia and Arcadio Flores-Vidal, Pablo and Díaz Chorne, Laura},\n  year      = {2014},\n  publisher = {Instituto de Juventud (INJUVE)},\n  isbn      = {978-8415368076}\n}\n"
+  official_pdf: https://www.injuve.es/sites/default/files/adjuntos/2019/05/emigracion_jovenes_2014.pdf
+  online_status: fuente institucional localizada
+
+- type: capitulo
+  title: El Sistema Político de Hungría, en Sistemas Políticos en Europa (2.ª ed.)
+  subtitle: ''
+  year: 2014
+  publisher: Tirant Lo Blanch
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Sistemas políticos comparados
+  pdf: ''
+  replication: ''
+  bibtex: "@incollection{lorenzo2014el,\n  title     = {El Sistema Político de Hungría, en Sistemas Políticos en Europa (2.ª ed.)},\n  author    = {Lorenzo Rodríguez, Javier},\n  year      = {2014},\n  publisher = {Tirant Lo Blanch},\n  pages     = {349-374},\n  isbn      = {978-8490861233}\n}\n"
+
+- type: capitulo
+  title: El Sistema Político de Hungría, en Sistemas Políticos en Europa
+  subtitle: ''
+  year: 2013
+  publisher: Tirant Lo Blanch
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Sistemas políticos comparados
+  pdf: ''
+  replication: ''
+  bibtex: "@incollection{lorenzo2013el,\n  title     = {El Sistema Político de Hungría, en Sistemas Políticos en Europa},\n  author    = {Lorenzo Rodríguez, Javier},\n  year      = {2013},\n  publisher = {Tirant Lo Blanch},\n  pages     = {349-374},\n  isbn      = {978-84-9053-387-1}\n}\n"
+
+- type: libro
+  title: Desmontando a Ni Ni. Un Estereotipo Juvenil en Tiempos de Crisis
+  subtitle: ''
+  year: 2011
+  publisher: Instituto de la Juventud en España
+  authors:
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Enrique Carreras
+    orcid: ''
+  - name: Rafael de Francisco
+    orcid: ''
+  - name: Gonzalo Caro
+    orcid: ''
+  - name: Diego Gastón
+    orcid: ''
+  - name: Concepción Fernández
+    orcid: 0000-0001-5664-6271
+  - name: Adela Roldán Márquez
+    orcid: 0000-0001-8490-2041
+  - name: Jesús Valero
+    orcid: 0000-0001-8174-0809
+  - name: Ricardo Zúñiga
+    orcid: 0000-0002-4350-7587
+  abstract: ''
+  categories:
+  - Juventud
+  pdf: https://injuve.es/node/66843/printable/print
+  replication: ''
+  bibtex: "@book{navarrete2011desmontando,\n  title     = {Desmontando a Ni Ni. Un Estereotipo Juvenil en Tiempos de Crisis},\n  author    = {Navarrete Moreno, Lorenzo and Lorenzo Rodríguez, Javier and Carreras, Enrique and de Francisco, Rafael and Caro, Gonzalo and Gastón, Diego and Fernández, Concepción and Roldán, Adela and Valero, Jesús and Zúñiga, Ricardo},\n  year      = {2011},\n  publisher = {Instituto de la Juventud en España},\n  isbn      = {978-84-96028-92-0}\n}\n"
+  official_url: https://injuve.es/node/66843/printable/print
+  online_status: fuente institucional localizada
+
+- type: articulo
+  title: Las Tecnologías de la Información y de la Comunicación en el Voto de los Residentes en el Extranjero. Un Análisis de 30 Países
+  subtitle: ''
+  year: 2010
+  publisher: Seguridad y Ciudadanía (vol. 3)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Comunicación política
+  - Elecciones
+  - TIC y democracia digital
+  pdf: 'https://www.researchgate.net/publication/263298730_Las_tecnologias_de_la_informacion_y_de_la_comunicacion_en_el_voto_de_los_residentes_en_el_extranjero_un_analisis_de_30_paises'
+  replication: ''
+  bibtex: "@article{lorenzo2010las,\n  title   = {Las Tecnologías de la Información y de la Comunicación en el Voto de los Residentes en el Extranjero. Un Análisis de 30 Países},\n  author  = {Lorenzo Rodríguez, Javier},\n  year    = {2010},\n  journal = {Seguridad y Ciudadanía (vol. 3)},\n  pages   = {45-77},\n  issn    = {1889-6316}\n}\n"
+
+- type: capitulo
+  title: 'La Percepción del Transfuguismo entre los Ciudadanos Españoles, en Transfuguismo Político: Escenarios y Respuestas'
+  subtitle: ''
+  year: 2009
+  publisher: Thomson Reuters. Civitas. Editorial Aranzadi
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Francisco J. Vanaclocha Bellver
+    orcid: 0000-0001-7195-2859
+  abstract: ''
+  categories:
+  - Partidos políticos
+  pdf: ''
+  replication: ''
+  bibtex: "@incollection{lorenzo2009la,\n  title     = {La Percepción del Transfuguismo entre los Ciudadanos Españoles, en Transfuguismo Político: Escenarios y Respuestas},\n  author    = {Lorenzo Rodríguez, Javier and Vanaclocha Bellver, Francisco J.},\n  year      = {2009},\n  publisher = {Thomson Reuters. Civitas. Editorial Aranzadi},\n  pages     = {575-593},\n  isbn      = {978-84-470-3176-4}\n}\n"
+
+- type: libro
+  title: Trata de Mujeres con Fines de Explotación Sexual en España
+  subtitle: ''
+  year: 2008
+  publisher: Federación de Mujeres Progresistas
+  authors:
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Cristina Cuenca García
+    orcid: 0000-0002-8591-6856
+  - name: Enriqueta Chicano
+    orcid: ''
+  abstract: ''
+  categories:
+  - Feminismo
+  pdf: https://violenciagenero.igualdad.gob.es/wp-content/uploads/EstudioTrataFederacionMujeresProgresistas.pdf
+  replication: ''
+  bibtex: "@book{navarrete2008trata,\n  title     = {Trata de Mujeres con Fines de Explotación Sexual en España},\n  author    = {Navarrete Moreno, Lorenzo and Lorenzo Rodríguez, Javier and Cuenca García, Cristina and Chicano, Enriqueta},\n  year      = {2008},\n  publisher = {Federación de Mujeres Progresistas}\n}\n"
+  official_pdf: https://violenciagenero.igualdad.gob.es/wp-content/uploads/EstudioTrataFederacionMujeresProgresistas.pdf
+  online_status: fuente institucional localizada
+
+- type: libro
+  title: Libro Blanco del Envase y Embalaje
+  subtitle: ''
+  year: 2008
+  publisher: Salon Internacional del Embalaje Hispack-Fira de Barcelona
+  authors:
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories: []
+  pdf: ''
+  replication: ''
+  bibtex: "@book{navarrete2008libro,\n  title     = {Libro Blanco del Envase y Embalaje},\n  author    = {Navarrete Moreno, Lorenzo and Lorenzo Rodríguez, Javier},\n  year      = {2008},\n  publisher = {Salon Internacional del Embalaje Hispack-Fira de Barcelona},\n  isbn      = {84-934050-3-5}\n}\n"
+
+- type: libro
+  title: Jóvenes y Fracaso Escolar en España
+  subtitle: ''
+  year: 2008
+  publisher: Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales
+  authors:
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Cristina Cuenca García
+    orcid: 0000-0002-8591-6856
+  - name: Susana Vázquez Cupeiro
+    orcid: 0000-0002-2707-1031
+  abstract: ''
+  categories:
+  - Juventud
+  pdf: https://www.injuve.es/sites/default/files/estudio-jovenesyfracasoescolar-completo.pdf
+  replication: ''
+  bibtex: "@book{navarrete2007jvenes,\n  title     = {Jóvenes y Fracaso Escolar en España},\n  author    = {Navarrete Moreno, Lorenzo and Lorenzo Rodríguez, Javier and Cuenca García, Cristina and Vázquez Cupeiro, Susana},\n  year      = {2007},\n  publisher = {Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales},\n  isbn      = {84-96028-44-5}\n}\n"
+
+- type: libro
+  title: Jóvenes, Autonomía Económica y Situaciones de Exclusión
+  subtitle: ''
+  year: 2007
+  publisher: Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Cristina Cuenca García
+    orcid: 0000-0002-8591-6856
+  - name: Susana Vázquez Cupeiro
+    orcid: 0000-0002-2707-1031
+  abstract: ''
+  categories:
+  - Juventud
+  pdf: https://injuve.es/sites/default/files/estudio-jovenesautonomiaexclusion-completo.pdf
+  replication: ''
+  bibtex: "@book{lorenzo2007jvenes,\n  title     = {Jóvenes, Autonomía Económica y Situaciones de Exclusión},\n  author    = {Lorenzo Rodríguez, Javier and Navarrete Moreno, Lorenzo and Cuenca García, Cristina and Vázquez Cupeiro, Susana},\n  year      = {2007},\n  publisher = {Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales},\n  isbn      = {NIPO: 208-07-020-4}\n}\n"
+  official_pdf: https://injuve.es/sites/default/files/estudio-jovenesautonomiaexclusion-completo.pdf
+  online_status: fuente institucional localizada
+
+- type: libro
+  title: Jóvenes, Fracaso Escolar e Inserción Social
+  subtitle: ''
+  year: 2007
+  publisher: Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Juventud
+  pdf: ''
+  replication: ''
+  bibtex: "@book{rodriguez2007jvenes,\n  title     = {Jóvenes, Fracaso Escolar e Inserción Social},\n  author    = {Lorenzo Rodríguez, Javier},\n  year      = {2007}\n}\n"
+
+- type: articulo
+  title: El Voto Electrónico en España. Historia, Experiencias y Percepción Ciudadana ante los Nuevos Sistemas de Votación
+  subtitle: ''
+  year: 2006
+  publisher: Colección de Textos Profesionales para Politólogos y Sociólogos (vol. 6)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Elecciones
+  pdf: ''
+  replication: ''
+  bibtex: "@article{lorenzo2006el,\n  title   = {El Voto Electrónico en España. Historia, Experiencias y Percepción Ciudadana ante los Nuevos Sistemas de Votación},\n  author  = {Lorenzo Rodríguez, Javier},\n  year    = {2006},\n  journal = {Colección de Textos Profesionales para Politólogos y Sociólogos (vol. 6)},\n  pages   = {65-76},\n  issn    = {84-611-2140-6}\n}\n"
+
+- type: libro
+  title: Jóvenes Adultos y Consecuencias Demográficas 2001/2005
+  subtitle: ''
+  year: 2006
+  publisher: Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales
+  authors:
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Celia Merino
+    orcid: ''
+  - name: Susana Vázquez Cupeiro
+    orcid: 0000-0002-2707-1031
+  abstract: ''
+  categories:
+  - Juventud
+  pdf: https://www.injuve.es/sites/default/files/jovenes_adultos_completo.pdf
+  replication: ''
+  bibtex: "@book{navarrete2006jvenes,\n  title     = {Jóvenes Adultos y Consecuencias Demográficas 2001/2005},\n  author    = {Navarrete Moreno, Lorenzo and Lorenzo Rodríguez, Javier and Merino, Celia and Vázquez Cupeiro, Susana},\n  year      = {2006},\n  publisher = {Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales},\n  isbn      = {84-96028-35-6}\n}\n"
+  official_url: https://www.injuve.es/sites/default/files/jovenes_adultos_completo.pdf
+  online_status: fuente institucional localizada
+
+- type: libro
+  title: Jóvenes, Derechos y Ciudadanía
+  subtitle: ''
+  year: 2006
+  publisher: Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Pilar Azagra
+    orcid: ''
+  - name: María Beneítez
+    orcid: 0000-0002-5349-7837
+  - name: Juan Luis Chulilla
+    orcid: 0000-0001-6136-3890
+  - name: Natalia Fernández
+    orcid: ''
+  - name: Susana Vázquez Cupeiro
+    orcid: 0000-0002-2707-1031
+  abstract: ''
+  categories:
+  - Juventud
+  pdf: https://www.injuve.es/sites/default/files/jovenes_derechos_y_ciudadania_completo.pdf
+  replication: ''
+  bibtex: "@book{lorenzo2006jvenes,\n  title     = {Jóvenes, Derechos y Ciudadanía},\n  author    = {Lorenzo Rodríguez, Javier and Navarrete Moreno, Lorenzo and Azagra, Pilar and Beneítez, María and Chulilla, Juan Luis and Fernández, Natalia and Vázquez Cupeiro, Susana},\n  year      = {2006},\n  publisher = {Instituto de la Juventud en España. Ministerio de Trabajo y Asuntos Sociales},\n  isbn      = {NIPO: 208-06-010-8}\n}\n"
+  official_url: https://www.injuve.es/sites/default/files/jovenes_derechos_y_ciudadania_completo.pdf
+  online_status: fuente institucional localizada
+
+- type: articulo
+  title: Instituciones, Políticas y Administraciones. Ocho Países al Análisis
+  subtitle: ''
+  year: 2005
+  publisher: Revista Gestión y Análisis de Políticas Públicas (vol. 32)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Sistemas políticos comparados
+  pdf: ''
+  replication: ''
+  bibtex: "@article{lorenzo2005instituciones,\n  title   = {Instituciones, Políticas y Administraciones. Ocho Países al Análisis},\n  author  = {Lorenzo Rodríguez, Javier},\n  year    = {2005},\n  journal = {Revista Gestión y Análisis de Políticas Públicas (vol. 32)},\n  pages   = {112-114},\n  issn    = {1134-6035}\n}\n"
+
+- type: articulo
+  title: La Lectura en la Generación de la Red. Jóvenes, Lectura e Internet
+  subtitle: ''
+  year: 2005
+  publisher: Revista de Estudios de Juventud (vol. 70)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Juventud
+  pdf: https://www.injuve.es/sites/default/files/art6_revista70.pdf
+  replication: ''
+  bibtex: "@article{lorenzo2005la,\n  title   = {La Lectura en la Generación de la Red. Jóvenes, Lectura e Internet},\n  author  = {Lorenzo Rodríguez, Javier},\n  year    = {2005},\n  journal = {Revista de Estudios de Juventud (vol. 70)},\n  pages   = {65-80},\n  issn    = {0211-4364}\n}\n"
+  official_pdf: https://www.injuve.es/sites/default/files/art6_revista70.pdf
+  online_status: fuente institucional localizada
+
+- type: capitulo
+  title: El Voto Electrónico en España. Historia, Experiencias y Percepción Ciudadana ante los Nuevos Sistemas de Votación, en Voto Electrónico. Entre Votos y Máquinas. Las Nuevas Tecnologías en los Procesos Electorales
+  subtitle: ''
+  year: 2005
+  publisher: Ariel Ciencia Política
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Elecciones
+  pdf: ''
+  replication: ''
+  bibtex: "@incollection{lorenzo2005el,\n  title     = {El Voto Electrónico en España. Historia, Experiencias y Percepción Ciudadana ante los Nuevos Sistemas de Votación},\n  author    = {Lorenzo Rodríguez, Javier},\n  editor    = {Tula, María Inés},\n  year      = {2005},\n  booktitle = {Voto Electrónico. Entre Votos y Máquinas. Las Nuevas Tecnologías en los Procesos Electorales},\n  publisher = {Ariel Ciencia Política},\n  address   = {Buenos Aires},\n  pages     = {169-208},\n  isbn      = {950-9122-90-4}\n}\n"
+
+- type: articulo
+  title: Gestión Pública y Desarrollo Social en los Noventa. La Trayectoria de Argentina y Chile
+  subtitle: ''
+  year: 2003
+  publisher: Gestión y Análisis de Políticas Públicas (vol. 26-27)
+  authors:
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories:
+  - Sistemas políticos comparados
+  pdf: ''
+  replication: ''
+  bibtex: "@article{lorenzo2003gestin,\n  title   = {Gestión Pública y Desarrollo Social en los Noventa. La Trayectoria de Argentina y Chile},\n  author  = {Lorenzo Rodríguez, Javier},\n  year    = {2003},\n  journal = {Gestión y Análisis de Políticas Públicas (vol. 26-27)},\n  pages   = {196-198},\n  issn    = {1134-6035}\n}\n"
+
+- type: libro
+  title: Libro Blanco del Envase y Embalaje en España
+  subtitle: ''
+  year: 2003
+  publisher: Salon Internacional del Embalaje Hispack-Fira de Barcelona
+  authors:
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories: []
+  pdf: ''
+  replication: ''
+  bibtex: "@book{navarrete2003libro,\n  title     = {Libro Blanco del Envase y Embalaje en España},\n  author    = {Navarrete Moreno, Lorenzo and Lorenzo Rodríguez, Javier},\n  year      = {2003},\n  publisher = {Salon Internacional del Embalaje Hispack-Fira de Barcelona},\n  isbn      = {84-930656-9-2}\n}\n"
+
+- type: libro
+  title: Libro Blanco del Envase y Embalaje en España
+  subtitle: ''
+  year: 2001
+  publisher: ''
+  authors:
+  - name: Lorenzo Navarrete Moreno
+    orcid: ''
+  - name: Javier Lorenzo Rodríguez
+    orcid: 0000-0002-4473-8360
+  abstract: ''
+  categories: []
+  pdf: ''
+  replication: ''
+  bibtex: "@book{navarrete2001libro,\n  title     = {Libro Blanco del Envase y Embalaje en España},\n  author    = {Navarrete Moreno, Lorenzo and Lorenzo Rodríguez, Javier},\n  year      = {2001}\n}\n"
+

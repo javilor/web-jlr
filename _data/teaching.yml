@@ -1,0 +1,633 @@
+# Configuración y actividades docentes en un único archivo.
+# Cambia el orden de las áreas aquí y la categoría de cada actividad en primary_area.
+
+areas:
+
+- id: politica
+  name: Ciencia política y relaciones internacionales
+  icon: globe-europe-africa
+
+- id: seguridad
+  name: Seguridad y dirección estratégica
+  icon: shield-check
+
+- id: gestion
+  name: Gestión y políticas públicas
+  icon: building
+
+- id: comunicacion
+  name: Comunicación y opinión pública
+  icon: chat-square-text
+
+- id: metodos
+  name: Sociología y métodos de investigación
+  icon: bar-chart-line
+
+- id: desarrollo
+  name: Cooperación, turismo e innovación docente
+  icon: lightbulb
+
+# Actividades docentes
+actividades:
+
+  - primary_area: politica
+    type: Grado
+    course: Introduction to Politics
+    center: Universidad Carlos III de Madrid
+    year: 2017–2023
+    areas:
+    - Ciencia política
+    programs:
+    - Curso Acceso Estudiantes Internacionales a Cursos de Grado
+
+  - primary_area: politica
+    type: Grado
+    course: Política Comparada I (en Inglés)
+    center: Universidad Carlos III de Madrid
+    year: 2017–2018
+    areas:
+    - Ciencia política
+    programs:
+    - Doble Grado en Derecho y Ciencias Políticas
+
+  - primary_area: politica
+    type: Grado
+    course: Casos de Estudios Internacionales (Seminario Multidisciplinar) (en Inglés)
+    center: Universidad Carlos III de Madrid
+    year: 2015–2026
+    areas:
+    - Ciencia política
+    - Relaciones internacionales
+    programs:
+    - Graduado o Graduada en Estudios Internacionales
+    - Doble Grado en Estudios Internacionales y Administración de Empresas
+    - Doble Grado en Estudios Internacionales y Derecho
+    - Doble Grado en Estudios Internacionales y Ciencias Políticas
+    - Doble Grado en Estudios Internacionales y Economia
+
+  - primary_area: metodos
+    type: Grado
+    course: Trabajo Fin de Grado
+    center: Universidad Carlos III de Madrid
+    year: 2015–2016
+    areas:
+    - Tutorización académica
+    - Sociología
+    programs:
+    - Doble Grado en Ciencias Políticas y Sociología
+
+  - primary_area: metodos
+    type: Grado
+    course: Técnicas Avanzadas de Investigacion en Ciencia Política
+    center: Universidad Carlos III de Madrid
+    year: '2014'
+    areas:
+    - Métodos de investigación
+    - Ciencia política
+    programs: []
+
+  - primary_area: politica
+    type: Grado
+    course: Política Comparada (en Inglés)
+    center: Universidad Carlos III de Madrid
+    year: 2014–2015
+    areas:
+    - Ciencia política
+    - Relaciones internacionales
+    programs:
+    - Grado en Ciencia Política
+    - Graduado o Graduada en Estudios Internacionales
+
+  - primary_area: comunicacion
+    type: Grado
+    course: Política y Comunicación
+    center: Universidad Carlos III de Madrid
+    year: 2014–2015
+    areas:
+    - Ciencia política
+    - Sociología
+    programs:
+    - Doble Grado en Ciencias Políticas y Sociología
+    - Grado en Ciencia Política
+
+  - primary_area: politica
+    type: Grado
+    course: Fundamentos de Ciencia Política
+    center: Universidad Carlos III de Madrid
+    year: 2014–2017
+    areas:
+    - Ciencia política
+    - Relaciones internacionales
+    programs:
+    - Grado en Ciencia Política
+    - Doble Grado en Estudios Internacionales y Ciencias Políticas
+
+  - primary_area: politica
+    type: Grado
+    course: Política Española I
+    center: Universidad Carlos III de Madrid
+    year: 2012–2013; 2017–2018
+    areas:
+    - Ciencia política
+    - Sociología
+    programs:
+    - Grado en Ciencias Políticas
+    - Doble Grado en Ciencias Políticas y Sociología
+    - Doble Grado en Derecho y Ciencias Políticas
+
+  - primary_area: politica
+    type: Grado
+    course: Comportamiento y Actores Políticos I
+    center: Universidad Carlos III de Madrid
+    year: 2010–2014
+    areas:
+    - Ciencia política
+    programs:
+    - Grado en Ciencias Políticas
+
+  - primary_area: metodos
+    type: Grado
+    course: Análisis Político I
+    center: Universidad Carlos III de Madrid
+    year: 2009–2010
+    areas:
+    - Métodos de investigación
+    - Ciencia política
+    - Sociología
+    programs:
+    - Doble Grado en Ciencias Políticas y Sociología
+
+  - primary_area: politica
+    type: Grado
+    course: Introducción al Sistema Político
+    center: Universidad Carlos III de Madrid
+    year: '2007'
+    areas:
+    - Ciencia política
+    programs:
+    - Humanidades
+
+  - primary_area: politica
+    type: Grado
+    course: Sistema Político Español II
+    center: Universidad Carlos III de Madrid
+    year: 2006–2008
+    areas:
+    - Ciencia política
+    programs:
+    - Estudios Combinados de Derecho / CC Políticas y de la Administración
+    - Ciencias Políticas y de la Administración
+
+  - primary_area: politica
+    type: Grado
+    course: Sistema Político Español I
+    center: Universidad Carlos III de Madrid
+    year: 2005–2008
+    areas:
+    - Ciencia política
+    programs:
+    - Estudios Combinados de Derecho / CC Políticas y de la Administración
+    - Ciencias Políticas y de la Administración
+
+  - primary_area: metodos
+    type: Grado
+    course: Sociología General. Imposición de Dos Módulos sobre Sociología de la Información
+    center: Universidad Complutense de Madrid
+    year: 2004–2005
+    areas:
+    - Sociología
+    - Innovación docente
+    programs:
+    - Graduado en Sociología
+
+  - primary_area: metodos
+    type: Grado
+    course: La Sociedad de la Información
+    center: Universidad Complutense de Madrid
+    year: 2002–2004
+    areas:
+    - Sociología
+    - Innovación docente
+    programs:
+    - Licenciado en Sociología
+
+  - primary_area: metodos
+    type: Posgrado
+    course: Talleres de Análisis Político II
+    center: Universidad Carlos III de Madrid
+    year: 2020–2022
+    areas:
+    - Métodos de investigación
+    - Ciencia política
+    programs:
+    - Master Universitario en Análisis Electoral y Político
+
+  - primary_area: metodos
+    type: Posgrado
+    course: Talleres de Análisis Político I
+    center: Universidad Carlos III de Madrid
+    year: 2018–2023
+    areas:
+    - Métodos de investigación
+    - Ciencia política
+    programs:
+    - Master Universitario en Análisis Electoral y Político
+
+  - primary_area: gestion
+    type: Posgrado
+    course: Ética, Transparencia y Gobierno Abierto
+    center: Universidad Carlos III de Madrid
+    year: 2017–2018
+    areas:
+    - Gestión y políticas públicas
+    - Ciencia política
+    programs:
+    - Master Universitario en Liderazgo Político y Social
+
+  - primary_area: comunicacion
+    type: Posgrado
+    course: Nuevas Tecnologías e Instrumentos de Gestión Política
+    center: Universidad Carlos III de Madrid
+    year: 2013–2014
+    areas:
+    - Opinión pública y comunicación digital
+    - Ciencia política
+    programs:
+    - Master Universitario en Liderazgo Político y Social
+
+  - primary_area: desarrollo
+    type: Posgrado
+    course: Comunicación para el Desarrollo
+    center: Solidaridad Internacional
+    year: '2011'
+    areas:
+    - Comunicación política
+    - Cooperación y desarrollo
+    programs:
+    - Escuela de Formación y Sensibilizacion sobre la Cooperación Internacional para el Desarrollo
+
+  - primary_area: seguridad
+    type: Posgrado
+    course: Políticas de Seguridad I
+    center: Universidad Carlos III y Dirección General de la Policía Yla Guardia Civil
+    year: '2011'
+    areas:
+    - Ciencia política
+    - Dirección estratégica y seguridad
+    programs:
+    - Curso de Ascenso a Comandante de la Guardia Civil
+
+  - primary_area: seguridad
+    type: Posgrado
+    course: Políticas de Seguridad y Gestión de Inteligencia
+    center: Universidad Carlos III de Madrid y Universidad Rey Juancarlos
+    year: '2010'
+    areas:
+    - Ciencia política
+    - Dirección estratégica y seguridad
+    programs: []
+
+  - primary_area: seguridad
+    type: Posgrado
+    course: Planificación Estratégica
+    center: U. Rey Juan Carlos I de Madrid, u. Carlos III de Madrid y u. Autonoma de Barcelona
+    year: 2010–2011
+    areas:
+    - Dirección estratégica y seguridad
+    - Gestión y políticas públicas
+    programs:
+    - Master Interuniversitario Analista de Inteligencia
+
+  - primary_area: gestion
+    type: Posgrado
+    course: La Distribución de Competencias en la Administración General del Estado
+    center: Instituto Nacional de Administración Pública
+    year: '2009'
+    areas:
+    - Gestión y políticas públicas
+    programs:
+    - Curso de Formación de Acceso al Cuerpo de Informáticos de la Administración General del Estado
+
+  - primary_area: gestion
+    type: Posgrado
+    course: Curso de Diseño, Análisis y Gestión de Proyectos de Intervencion Social
+    center: Universidad Camilo Jose Cela
+    year: '2009'
+    areas:
+    - Gestión y políticas públicas
+    programs:
+    - Curso de Diseño, Análisis y Gestión de Proyectos de Intervencion Social
+
+  - primary_area: seguridad
+    type: Posgrado
+    course: Dirección Estratégica
+    center: Ilustre Colegio Nacional de Doctores y Licenciados en Ciencias Políticas y Sociología
+    year: 2008–2011
+    areas:
+    - Dirección estratégica y seguridad
+    - Gestión y políticas públicas
+    programs:
+    - Curso de Especialista en Consultoría del Sector Público
+
+  - primary_area: seguridad
+    type: Posgrado
+    course: Políticas, Estrategias y Modelos de Gestión de la Seguridad
+    center: Universidad Carlos III de Madrid
+    year: 2006–2012
+    areas:
+    - Dirección estratégica y seguridad
+    programs:
+    - Master en Dirección y Gestión de la Seguridad
+
+  - primary_area: seguridad
+    type: Posgrado
+    course: Fundamentos de Análisis Estratégico
+    center: Universidad Carlos III de Madrid y Ayuntamiento de Madrid
+    year: '2006'
+    areas:
+    - Ciencia política
+    - Dirección estratégica y seguridad
+    programs:
+    - Curso Superior de Especialista en Dirección de la Seguridad Ciudadana Local
+
+  - primary_area: desarrollo
+    type: Posgrado
+    course: Planificación y Gestión de Proyectos de Cooperación
+    center: Ayuntamiento de Madrid
+    year: '2006'
+    areas:
+    - Gestión y políticas públicas
+    - Cooperación y desarrollo
+    - Relaciones internacionales
+    programs:
+    - XXVI Programa Iberoamericano de Formación Municipal de la Ucci
+
+  - primary_area: seguridad
+    type: Posgrado
+    course: Dirección Estratégica en Situaciones de Crisis
+    center: Escuela Nacional de Protección Civil
+    year: '2005'
+    areas:
+    - Dirección estratégica y seguridad
+    programs:
+    - Curso Superior Especialista
+
+  - primary_area: gestion
+    type: Posgrado
+    course: Planificación y Gestión de Proyectos
+    center: Dirección General de Protección Civil y Emergencias
+    year: 2005–2006
+    areas:
+    - Gestión y políticas públicas
+    - Relaciones internacionales
+    programs:
+    - III Curso Iberoamericano sobre Gestión de Centros y Programas de Formación en Materia de Protección Civil
+
+  - primary_area: seguridad
+    type: Posgrado
+    course: Dirección Estratégica
+    center: Universidad Carlos III de Madrid
+    year: 2004–2012
+    areas:
+    - Dirección estratégica y seguridad
+    - Relaciones internacionales
+    - Gestión y políticas públicas
+    programs:
+    - Master en Dirección y Gestión de la Seguridad
+    - Master en Gestión y Análisis de Políticas Públicas para Directivos Iberoamericanos. UC3M, FIIAPP, INAP
+    - Master Analista de Inteligencia
+    - Curso de Acceso a Comandante de la Guardia Civil
+
+  - primary_area: metodos
+    type: Posgrado
+    course: Sondeos de Opinión
+    center: Fundacion General de la Universidad Complutense de Madrid
+    year: 2004–2006
+    areas:
+    - Métodos de investigación
+    - Métodos cuantitativos
+    - Comunicación política
+    - Gestión y políticas públicas
+    programs:
+    - Master en Comunicación en Instituciones Públicas
+
+  - primary_area: comunicacion
+    type: Posgrado
+    course: Comunicación Política Corporativa
+    center: Fundación General de la Universidad Complutense de Madrid
+    year: '2003'
+    areas:
+    - Comunicación política
+    programs:
+    - Docencia No Oficial
+
+  - primary_area: comunicacion
+    type: Posgrado
+    course: Psicologia de la Comunicación Corporativa
+    center: Fundacion General de la Universidad Complutense de Madrid
+    year: '2003'
+    areas:
+    - Comunicación política
+    programs: []
+
+  - primary_area: metodos
+    type: Posgrado
+    course: Técnicas Cualitativas Aplicadas al Marketing
+    year: ''
+    areas:
+    - Métodos de investigación
+    - Métodos cualitativos
+    programs:
+    - Curso Especialista
+
+  - primary_area: gestion
+    type: Cursos
+    course: Curso de Formación de Acceso al Cuerpo de Informáticos de la Administración General del Estado
+    center: Instituto Nacional de Administración Pública (INAP)
+    year: '2008'
+    areas:
+    - Gestión y políticas públicas
+    - Innovación docente
+    programs: []
+
+  - primary_area: seguridad
+    type: Cursos
+    course: Curso Superior de Especialista. Dirección de la Seguridad Ciudadana Local
+    center: Universidad Carlos III de Madrid
+    year: '2007'
+    areas:
+    - Dirección estratégica y seguridad
+    programs: []
+
+  - primary_area: gestion
+    type: Cursos
+    course: Curso en Dirección y Gestión de Proyectos para Directivos Públicos
+    center: Escuela Nacional de Protección Civil
+    year: 2006–2007
+    areas:
+    - Ciencia política
+    programs: []
+
+  - primary_area: desarrollo
+    type: Cursos
+    course: El Turismo Como Negocio
+    center: Ayuntamiento de Colmenar Viejo
+    year: '2004'
+    areas:
+    - Turismo
+    programs: []
+
+  - primary_area: desarrollo
+    type: Cursos
+    course: El Turismo y las Tecnologías de la Información y de la Comunicación
+    center: Ayuntamiento de Colmenar Viejo
+    year: '2004'
+    areas:
+    - Turismo
+    programs: []
+
+  - primary_area: desarrollo
+    type: Cursos
+    course: Agente de Desarrollo Turístico
+    center: Servicio Regional de Empleo
+    year: '2003'
+    areas:
+    - Turismo
+    - Cooperación y desarrollo
+    programs: []
+
+  - primary_area: desarrollo
+    type: Cursos
+    course: Técnico de Información Turística. Servicio Regional de Empleo. Plan FIP. Comunidad de Madrid
+    center: Servicio Regional de Empleo
+    year: '2003'
+    areas:
+    - Turismo
+    - Innovación docente
+    programs: []
+
+  - primary_area: desarrollo
+    type: Innovación docente
+    course: Laboratorio de Ideas / Europa
+    center: Universidad Carlos III de Madrid
+    year: 2021–2022
+    areas:
+    - Ciencia política
+    programs: []
+
+  - primary_area: desarrollo
+    type: Innovación docente
+    course: Proceso Dual de Blended Learning en Tecnologías Aplicadas a la Impartición de Docencia en Ciencias Sociales
+    center: Universidad Carlos III de Madrid
+    year: 2016–2017
+    areas:
+    - Innovación docente
+    programs: []
+
+  - primary_area: desarrollo
+    type: Innovación docente
+    course: Internacionalización de la Docencia en Estudios de Grado y Primer y Segundo Ciclo
+    center: Universidad Carlos III de Madrid
+    year: 2012–2013
+    areas:
+    - Relaciones internacionales
+    - Innovación docente
+    programs: []
+
+  - primary_area: seguridad
+    type: Material docente
+    course: Análisis y Dirección Estratégica
+    year: ''
+    areas:
+    - Dirección estratégica y seguridad
+    programs:
+    - Estudios Combinados de Derecho / CC Políticas y de la Administración
+
+  - primary_area: politica
+    type: Material docente
+    course: Biblioteca para Jóvenes
+    year: ''
+    areas:
+    - Ciencia política
+    programs: []
+
+  - primary_area: seguridad
+    type: Material docente
+    course: Dirección Estratégica
+    year: ''
+    areas:
+    - Dirección estratégica y seguridad
+    programs: []
+
+  - primary_area: desarrollo
+    type: Material docente
+    course: 'Materiales Cursos Formación Líderes Locales: Estrategias para Ganar y Gobierno Local'
+    year: ''
+    areas:
+    - Innovación docente
+    programs: []
+
+  - primary_area: seguridad
+    type: Material docente
+    course: Curso Superior Especialista de Seguridad Ciudadana Local
+    year: ''
+    areas:
+    - Dirección estratégica y seguridad
+    programs: []
+
+  - primary_area: seguridad
+    type: Material docente
+    course: Curso Superior Especialista en Dirección de la Seguridad Ciudadana Local
+    year: ''
+    areas:
+    - Dirección estratégica y seguridad
+    programs: []
+
+  - primary_area: comunicacion
+    type: Material docente
+    course: Internet, Redes Sociales y Estudios de Opinión Pública
+    year: ''
+    areas:
+    - Opinión pública y comunicación digital
+    programs: []
+
+  - primary_area: desarrollo
+    type: Material docente
+    course: Comunicación para el Desarrollo
+    year: ''
+    areas:
+    - Comunicación política
+    - Cooperación y desarrollo
+    programs: []
+
+  - primary_area: comunicacion
+    type: Posgrado
+    course: Online Campaigns
+    center: Fundación Jaime Vera
+    year: '2011'
+    areas:
+    - Comunicación política
+    - Ciencia política
+    programs:
+    - Master en Comunicación Política
+
+  - primary_area: comunicacion
+    type: Posgrado
+    course: Online Campaigns
+    center: Fundación Ideas
+    year: '2010'
+    areas:
+    - Comunicación política
+    - Ciencia política
+    programs:
+    - Master Jóvenes Líderes
+
+  - primary_area: comunicacion
+    type: Cursos
+    course: Online Campaign Management
+    center: Fundación Pablo Iglesias
+    year: 2010–2011
+    areas:
+    - Comunicación política
+    programs:
+    - Executive Training

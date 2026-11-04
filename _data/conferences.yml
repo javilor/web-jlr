@@ -1,0 +1,418 @@
+- title: "Rendición Pública de Cuentas. Métodos y Experiencias Inspiradoras en España y América Latina"
+  year: 2023
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "La Metodología de la Rendición de Cuentas del Gobierno de España. \"Cumpliendo\""
+
+- title: "European Political Science Association"
+  year: 2022
+  city: "Prague"
+  country: "Czech Republic"
+  lat: 50.0755
+  lon: 14.4378
+  papers:
+    - "Tooting Your Own Horn: Gender Stereotypes in Members of Parliament Twitter Bios"
+
+- title: "La Ciencia Política Ante los Nuevos Retos Globales"
+  year: 2022
+  city: "Girona"
+  country: "Spain"
+  lat: 41.9794
+  lon: 2.8214
+  papers:
+    - "Are European Political Parties Contributing to the Formation of a European Public Sphere?"
+
+- title: "Midwest Political Science Association (MPSA) Annual Conference"
+  year: 2021
+  city: "Chicago"
+  country: "United States"
+  lat: 41.8781
+  lon: -87.6298
+  papers:
+    - "Tooting Your Own Horn: Gender Stereotypes in Members of Parliament Twitter Bios"
+
+- title: "Conference of Europeanists"
+  year: 2019
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "Endorsement and Reinforcement in the Intra-Party Communication in Campaign"
+    - "Independence as a Disillusion? Online Polarization in the Catalonian Elections"
+
+- title: "2018 - Global Communication Association"
+  year: 2018
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "Targeting Opinion Leaders in the Twittersphere"
+    - "Is It All about Independence? A Closer Look of Public Discussion in Polarized Elections"
+    - "Beyond Voting Here and There: Youth Transnational Participation in the EU"
+
+- title: "European Consortium of Political Research (ECPR)"
+  year: 2018
+  city: "Hamburg"
+  country: "Germany"
+  lat: 53.5511
+  lon: 9.9937
+  papers:
+    - "Independence as a Disillusion? Online Polarization in the Catalonian Elections"
+
+- title: "Party Congress Workshop"
+  year: 2018
+  city: "Vienna"
+  country: "Austria"
+  lat: 48.2082
+  lon: 16.3738
+  papers:
+    - "Endorsement and Reinforcement in the Intra-Party Communication in Campaign"
+
+- title: "American Political Science Association (APSA)"
+  year: 2018
+  city: "Boston"
+  country: "United States"
+  lat: 42.3601
+  lon: -71.0589
+  papers:
+    - "Independence as a Disillusion? Online Polarization in the Catalonian Elections"
+
+- title: "European Political Science Association"
+  year: 2017
+  city: "Milan"
+  country: "Italy"
+  lat: 45.4642
+  lon: 9.19
+  papers:
+    - "Tweeting to the Choir? Measuring Exposure to Ideologically Diverse Campaign Messages on Twitter"
+
+- title: "13th ESA Conference Report"
+  year: 2017
+  city: "Athens"
+  country: "Greece"
+  lat: 37.9838
+  lon: 23.7275
+  papers:
+    - "Searching for Emigrants: A Combined Method and a Comparative Study in a European Youth Mobility Survey"
+    - "European Identity and Mobility. Is It the Taking Part that Counts?"
+
+- title: "Midwest Political Science Association (MPSA) Annual Conference"
+  year: 2016
+  city: "Chicago"
+  country: "United States"
+  lat: 41.8781
+  lon: -87.6298
+  papers:
+    - "See No Evil, Hear No Evil: Voters Follow Candidates but Who See American Candidates on Their Timelines"
+
+- title: "Social Science Lunch-Workshop"
+  year: 2015
+  city: "Getafe"
+  country: "Spain"
+  lat: 40.3057
+  lon: -3.7327
+  papers:
+    - "Organizador del Seminario del Departamento"
+
+- title: "Midwest Political Science Association (MPSA) Annual Conference: 2015"
+  year: 2015
+  city: "Chicago"
+  country: "United States"
+  lat: 41.8781
+  lon: -87.6298
+  papers:
+    - "Going Public with Private Profile? Analysing the Online Strategies of 2014 European Parliament Election Candidates"
+
+- title: "Digital Media, Power and Democracy in Electoral Campaigns"
+  year: 2015
+  city: "Washington"
+  country: "United States"
+  lat: 38.9072
+  lon: -77.0369
+  papers:
+    - "They're Here...: Western, Central and Eastern European Parties on Users' Social Media Timelines"
+
+- title: "American Political Science Association (APSA) Annual Conference: 2015"
+  year: 2015
+  city: "San Francisco"
+  country: "United States"
+  lat: 37.7749
+  lon: -122.4194
+  papers:
+    - "Balancing the Competition? Niche Parties vs Major Parties Campaigning Online"
+
+- title: "Midwest Political Science Association"
+  year: 2014
+  city: "Chicago"
+  country: "United States"
+  lat: 41.8781
+  lon: -87.6298
+  papers:
+    - "Political Parties Online: What Do They Offer? A Longitudinal Analysis of Italian and Spanish Cases"
+
+- title: "110 Annual Conference of the American Political Science Association"
+  year: 2014
+  city: "Washington"
+  country: "United States"
+  lat: 38.9072
+  lon: -77.0369
+  papers:
+    - "Why Do Parties Use Internet during Electoral Campaigns? The Case of 2014 EU Parliamentary Elections"
+
+- title: "V Congreso Internacional en Gobierno, Administración y Políticas Públicas (GIGAPP-IUIOG)"
+  year: 2014
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "¿Personas o Partidos? La Percepción del Transfuguismo en la Clase Media Española"
+
+- title: "Ciberpolítica"
+  year: 2013
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "Una Visión Escéptica sobre la Ciberpolítica"
+
+- title: "CMUN. Simulador de la Asamblea General de Naciones Unidas"
+  year: 2013
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "La Censura en Internet"
+
+- title: "2013 ANUDI"
+  year: 2013
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "Internet Censorship"
+
+- title: "II Jornadas Españolas de Ciberpolítica"
+  year: 2013
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "¿Qué Ofrecen los Partidos Políticos en la Red? Una Visión de la Oferta de los Partidos Españoles en la Red durante las Campañas Electorales"
+
+- title: "Reshaping Power, Shifting Boundaries. 2012 World Congress of Political Science"
+  year: 2012
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "¿Personas o Partidos? La Percepción del Transfuguismo y las Paradojas de la Representación Política"
+
+- title: "III Jornada Comunicación Corporativa 2.0 la Comunicación Política (Nacional)"
+  year: 2011
+  city: "Getafe"
+  country: "Spain"
+  lat: 40.3057
+  lon: -3.7327
+  papers:
+    - "El Futuro de la Comunicación Política 2.0"
+
+- title: "Programa Mobility Turquia (Internacional)"
+  year: 2011
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "Spanish Political System"
+
+- title: "Seminario Permanente de Gobierno y Administración Pública (Nacional)"
+  year: 2010
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "Las Nuevas Tecnologías como Instrumento de Atención al Ciudadano"
+
+- title: "Escuela de Verano"
+  year: 2009
+  city: "Teruel"
+  country: "Spain"
+  lat: 40.3456
+  lon: -1.1065
+  papers:
+    - "Las Competencias de Seguridad en el Estatuto de Autonomía de Aragón"
+
+- title: "Second European Summit. Measuring the IT Society Internacional"
+  year: 2008
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "Una Aproximación al Nivel Local: Penetración y Uso de las TIC en Rivas-Vaciamadrid"
+
+- title: "2nd European Summit E-Government"
+  year: 2008
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "El Caso de la Participación Ciudadana a través de las TIC; Rivas Participa"
+
+- title: "Curso de Verano"
+  year: 2008
+  city: "Teruel"
+  country: "Spain"
+  lat: 40.3456
+  lon: -1.1065
+  papers:
+    - "La Participación Política en la Red"
+
+- title: "Cursos de Verano"
+  year: 2008
+  city: "A Coruña"
+  country: "Spain"
+  lat: 43.3623
+  lon: -8.4115
+  papers:
+    - "E-Democracia en España e Italia. Curso Redes Sociales y Participación Política en la Red"
+
+- title: "VII Jornadas Profesionales"
+  year: 2007
+  city: "Albacete"
+  country: "Spain"
+  lat: 38.9943
+  lon: -1.8585
+  papers:
+    - "Los Partidos Políticos en la Red"
+
+- title: "Integration and / or Fragmentation (Internacional)"
+  year: 2007
+  city: "Ljubljana"
+  country: "Slovenia"
+  lat: 46.0569
+  lon: 14.5058
+  papers:
+    - "Spanish and Italian Political Culture: The Impact of EU Matter at National Level"
+
+- title: "VIII Congreso Español de Ciencia Política y de la Administración. Política para un Mundo en Cambio"
+  year: 2007
+  city: "Valencia"
+  country: "Spain"
+  lat: 39.4699
+  lon: -0.3763
+  papers:
+    - "Las TIC en los Procesos Electorales como Instrumentos de Gobernanza"
+
+- title: "EGPA Annual Conference (Internacional)"
+  year: 2005
+  city: "Bern"
+  country: "Switzerland"
+  lat: 46.948
+  lon: 7.4474
+  papers:
+    - "Local Governance Accountability and ICTs: Ciudadanos 2005; a Democracy Experience through the Internet"
+
+- title: "VII Congreso de la Asociación Española de Ciencia Política y de la Administración"
+  year: 2005
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "Flash Mobs, las TIC al Servicio de la Movilización Política"
+    - "Evaluación de la Experiencia de Voto Electrónico en el Referéndum Español del Tratado por el que se Establece una Constitución para Europa"
+
+- title: "Democracia y Buen Gobierno. VII Congreso Español de Ciencia Política y de la Administración"
+  year: 2005
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "La Percepción Ciudadana de la E-Democracia y el E-Gobierno"
+
+- title: "Congreso Nacional de Ciencia Política (Internacional)"
+  year: 2005
+  city: "Cordoba"
+  country: "Argentina"
+  lat: -31.4201
+  lon: -64.1888
+  papers:
+    - "El Voto Electrónico en España"
+
+- title: "Sociologías de un Tiempo Incierto"
+  year: 2004
+  city: "Bilbao"
+  country: "Spain"
+  lat: 43.263
+  lon: -2.935
+  papers:
+    - "Viejos Actores y Nuevos Comportamientos Políticos: la Influencia de las Tecnologías de la Información y de la Comunicación en los Actores Políticos Tradicionales"
+
+- title: "Mesa Redonda: Análisis de los Resultados Electorales del 14-M y Perspectiva de la Nueva Legislatura"
+  year: 2004
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "El Uso de las TIC en las Elecciones del 14-M"
+
+- title: "Encuentro E-Democracia. Escuela de Verano el Escorial UCM"
+  year: 2004
+  city: "El Escorial"
+  country: "Spain"
+  lat: 40.5885
+  lon: -4.1487
+  papers:
+    - "Retos de la Democracia Electrónica; un Espacio para el Análisis Politológico y Tecnológico"
+
+- title: "V Semana de la Ciencia de la Comunidad de Madrid"
+  year: 2004
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "Uso y Estudio de las TIC en los Actores Políticos"
+
+- title: "Mesa Redonda: La Seguridad y la Defensa en el Espacio Europeo"
+  year: 2004
+  city: "Alicante"
+  country: "Spain"
+  lat: 38.3452
+  lon: -0.481
+  papers:
+    - "Las Políticas de Coordinación de las FCSE en Europa"
+
+- title: "VI Congreso Español de Ciencia Política y de la Administración. Gobernar en Europa, Gobernar Europa"
+  year: 2003
+  city: "Barcelona"
+  country: "Spain"
+  lat: 41.3851
+  lon: 2.1734
+  papers:
+    - "La E-Administración: ¿Una Administración Asimétrica?"
+
+- title: "I Congreso Profesional de Politólogos y Sociólogos"
+  year: 2001
+  city: "Madrid"
+  country: "Spain"
+  lat: 40.4168
+  lon: -3.7038
+  papers:
+    - "I Congreso Profesional de Politólogos y Sociólogos"
