@@ -1,0 +1,54 @@
+---
+title: "CV"
+output-file: "cv"
+page-layout: full
+toc: false
+title-block-banner: false
+body-classes: cv-page
+format:
+  html:
+    css: styles.css
+execute:
+  echo: false
+---
+
+```{=html}
+<section class="cv-hero-full">
+  <div class="cv-hero-inner">
+
+    <div class="cv-hero-left">
+      <h1 class="cv-hero-title">PhD. Javier <br> Lorenzo-Rodriguez</h1>
+      <div class="cv-hero-sub">
+        Universidad Carlos III de Madrid <br>
+        Investigación en opinión pública y comportamiento político.
+      </div>
+    </div>
+
+    <div class="cv-hero-right">
+      <div class="cv-hero-actions">
+        <a class="cv-btn" href="files/cv/javier.lorenzo_cv.pdf">Descargar CV</a>
+        <a class="cv-link" href="https://orcid.org/0000-0002-4473-8360" target="_blank">
+          <img src="images/orcid.svg" class="cv-icon" alt="ORCID">
+          ORCID
+        </a>
+      
+      <a class="cv-link" href="https://scholar.google.com/citations?user=kBypKr4AAAAJ&hl=en" target="_blank">
+          <img src="images/google-scholar.svg" class="cv-icon" alt="Google Scholar">
+          Google Scholar
+        </a>
+        
+      </div>
+    </div>
+
+  </div>
+</section>
+```
+
+```{=html}
+
+<p class="cv-mobile-note"><a href="files/cv/javier.lorenzo_cv.pdf" target="_blank" rel="noopener">Abrir el CV en una pestaña nueva ↗</a></p>
+<div class="cv-pdf">
+  <iframe src="files/cv/javier.lorenzo_cv.pdf" title="Currículum de Javier Lorenzo Rodríguez" loading="lazy"></iframe>
+</div>
+  
+```

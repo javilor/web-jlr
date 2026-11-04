@@ -1,0 +1,25 @@
+---
+title: "INSTITUCIONAL"
+page-layout: full
+toc: false
+body-classes: institucional-page
+format:
+  html:
+    css: styles.css
+engine: knitr
+execute:
+  echo: false
+---
+
+```{r}
+#| include: false
+library(yaml)
+library(htmltools)
+source("R/institucional_render.R")
+institucional_data <- read_yaml("_data/institucional.yml")
+```
+
+```{r}
+#| results: asis
+render_trayectoria_institucional(institucional_data$trayectoria)
+```

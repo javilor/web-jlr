@@ -1,0 +1,211 @@
+---
+title: "INVESTIGACION"
+page-layout: full
+
+toc: false
+body-classes: research-page
+
+format:
+  html:
+    css: styles.css
+
+engine: knitr
+execute:
+  echo: false
+---
+
+```{r}
+#| include: false
+library(yaml)
+library(htmltools)
+
+source("R/research_render.R")
+talks <- read_yaml("_data/research.yml")
+```
+
+```{=html}
+<nav class="research-main-tabs" role="tablist" aria-label="Secciones de investigación">
+  <button type="button" class="research-main-tab is-active" id="tab-proyectos" role="tab" aria-selected="true" aria-controls="panel-proyectos" data-panel="proyectos"><i class="bi bi-folder2-open" aria-hidden="true"></i> Proyectos</button>
+  <button type="button" class="research-main-tab" id="tab-evaluacion" role="tab" aria-selected="false" aria-controls="panel-evaluacion" data-panel="evaluacion" tabindex="-1"><i class="bi bi-journal-check" aria-hidden="true"></i> Evaluación científica</button>
+  <button type="button" class="research-main-tab" id="tab-asociaciones" role="tab" aria-selected="false" aria-controls="panel-asociaciones" data-panel="asociaciones" tabindex="-1"><i class="bi bi-people" aria-hidden="true"></i> Asociaciones</button>
+  <button type="button" class="research-main-tab" id="tab-grupos" role="tab" aria-selected="false" aria-controls="panel-grupos" data-panel="grupos" tabindex="-1"><i class="bi bi-diagram-3" aria-hidden="true"></i> Grupos de investigación</button>
+</nav>
+<div id="panel-proyectos" class="research-main-panel" role="tabpanel" aria-labelledby="tab-proyectos">
+```
+
+```{r}
+#| results: asis
+#| message: false
+#| warning: false
+render_research_layout(talks)
+```
+
+```{=html}
+</div>
+<div id="panel-evaluacion" class="research-main-panel" role="tabpanel" aria-labelledby="tab-evaluacion" hidden>
+```
+
+```{r}
+#| results: asis
+#| message: false
+#| warning: false
+academic_data <- read_yaml("_data/actividad_academica.yml")
+render_actividad_academica(academic_data, "evaluacion_cientifica")
+```
+
+```{=html}
+</div>
+<div id="panel-asociaciones" class="research-main-panel" role="tabpanel" aria-labelledby="tab-asociaciones" hidden>
+```
+
+```{r}
+#| results: asis
+#| message: false
+#| warning: false
+render_actividad_academica(academic_data, "asociaciones_academicas")
+```
+
+```{=html}
+</div>
+<div id="panel-grupos" class="research-main-panel" role="tabpanel" aria-labelledby="tab-grupos" hidden>
+```
+
+```{r}
+#| results: asis
+#| message: false
+#| warning: false
+render_actividad_academica(academic_data, "grupos_investigacion")
+```
+
+</div>
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // Pestañas principales, independientes de los filtros de proyectos.
+  const mainTabs = Array.from(document.querySelectorAll(".research-main-tab"));
+  const mainPanels = Array.from(document.querySelectorAll(".research-main-panel"));
+  // Mantener los filtros de Proyectos inmediatamente debajo de las pestañas.
+  // Medir la altura real para que funcione con distintas anchuras y zoom.
+  const mainTabsNav = document.querySelector(".research-main-tabs");
+  if (mainTabsNav) {
+    const syncTabHeight = () => {
+      document.body.style.setProperty("--research-main-tabs-height", `${mainTabsNav.getBoundingClientRect().height}px`);
+    };
+    syncTabHeight();
+    if (typeof ResizeObserver !== "undefined") {
+      const tabSizeObserver = new ResizeObserver(syncTabHeight);
+      tabSizeObserver.observe(mainTabsNav);
+    }
+    window.addEventListener("resize", syncTabHeight, { passive: true });
+  }
+  function activateMainTab(tab, focus = false) {
+    mainTabs.forEach(t => {
+      const selected = t === tab;
+      t.classList.toggle("is-active", selected);
+      t.setAttribute("aria-selected", String(selected));
+      t.tabIndex = selected ? 0 : -1;
+    });
+    mainPanels.forEach(panel => { panel.hidden = panel.id !== "panel-" + tab.dataset.panel; });
+    if (focus) tab.focus();
+  }
+  mainTabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => activateMainTab(tab));
+    tab.addEventListener("keydown", e => {
+      let next = null;
+      if (e.key === "ArrowRight") next = (index + 1) % mainTabs.length;
+      if (e.key === "ArrowLeft") next = (index - 1 + mainTabs.length) % mainTabs.length;
+      if (e.key === "Home") next = 0;
+      if (e.key === "End") next = mainTabs.length - 1;
+      if (next !== null) { e.preventDefault(); activateMainTab(mainTabs[next], true); }
+    });
+  });
+
+  const pills = document.querySelectorAll(".research-pill");
+  const tagPills = document.querySelectorAll(".research-tag-pill");
+  const cards = document.querySelectorAll(".research-card");
+  let activeCat = "";
+  let activeTag = "";
+
+  const applyResearchFilters = () => {
+    cards.forEach(card => {
+      const tags = (card.dataset.tags || "").split(/\s+/).filter(Boolean);
+      const showCat = !activeCat || card.dataset.cat === activeCat;
+      const showTag = !activeTag || tags.includes(activeTag);
+      card.classList.toggle("is-hidden", !(showCat && showTag));
+    });
+  };
+
+  pills.forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeCat = btn.dataset.cat || "";
+      pills.forEach(b => b.classList.remove("is-active"));
+      btn.classList.add("is-active");
+      applyResearchFilters();
+    });
+  });
+
+  const tagTrigger = document.getElementById("research-tag-trigger");
+  const tagPanel = document.getElementById("research-tag-panel");
+
+  if (tagTrigger && tagPanel) {
+    tagTrigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const willOpen = tagPanel.hidden;
+      tagPanel.hidden = !willOpen;
+      tagTrigger.setAttribute("aria-expanded", String(willOpen));
+    });
+    document.addEventListener("click", (e) => {
+      if (!tagPanel.hidden && !tagPanel.contains(e.target) && !tagTrigger.contains(e.target)) {
+        tagPanel.hidden = true;
+        tagTrigger.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  tagPills.forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeTag = btn.dataset.tag || "";
+      tagPills.forEach(b => b.classList.remove("is-active"));
+      btn.classList.add("is-active");
+      if (tagTrigger) {
+        const label = activeTag ? btn.childNodes[0].textContent.trim() : "Temas";
+        tagTrigger.classList.toggle("has-filter", !!activeTag);
+        tagTrigger.innerHTML = `<i class="bi bi-tag-fill" aria-hidden="true"></i> ${label} <i class="bi bi-chevron-down" aria-hidden="true"></i>`;
+      }
+      if (tagPanel) { tagPanel.hidden = true; tagTrigger?.setAttribute("aria-expanded", "false"); }
+      applyResearchFilters();
+    });
+  });
+
+  // Only show "Más" when the description is actually clipped by the
+  // 5-line clamp; clicking it expands/collapses in place.
+  document.querySelectorAll(".research-desc").forEach(desc => {
+    if (desc.scrollHeight > desc.clientHeight + 1) {
+      const btn = document.querySelector(`.research-desc-toggle[data-target="${desc.id}"]`);
+      if (btn) {
+        btn.hidden = false;
+        btn.addEventListener("click", () => {
+          const expanded = desc.classList.toggle("is-expanded");
+          btn.textContent = expanded ? "Menos" : "Más";
+        });
+      }
+    }
+  });
+
+  // Same pattern for titles clipped by the 3-line limit.
+  document.querySelectorAll(".research-title").forEach(titleEl => {
+    if (titleEl.scrollHeight > titleEl.clientHeight + 1) {
+      const btn = document.querySelector(`.research-title-toggle[data-target="${titleEl.id}"]`);
+      if (btn) {
+        btn.hidden = false;
+        btn.addEventListener("click", () => {
+          const expanded = titleEl.classList.toggle("is-expanded");
+          btn.textContent = expanded ? "Ver menos" : "Ver título completo";
+        });
+      }
+    }
+  });
+});
+</script>
+```

@@ -1,0 +1,66 @@
+
+project:
+  type: website
+  preview:
+    port: 5050
+
+website:
+  cookie-consent: true
+  search: true
+  title: "JLR"
+
+  navbar:
+    pinned: true
+    background: "#1B2632"
+
+    left:
+      - research.qmd
+      - publications.qmd
+      - conferences.qmd
+      - media.qmd
+      - institucional.qmd
+      - teaching.qmd
+      - cv.qmd
+
+    right:
+      - href: https://github.com/javilor
+        icon: github
+
+      - href: https://www.linkedin.com/in/javilord/?originalSubdomain=es
+        icon: linkedin
+
+      - href: https://x.com/javilor
+        icon: twitter-x
+
+      - href: https://web-cdn.bsky.app/profile/did:plc:uwgxvibwzvcloh2hut5saula
+        text: "<img src='/images/bluesky.svg' class='navicon' alt='bluesky'>"
+
+      - href: https://www.instagram.com/javilord/
+        text: "<img src='images/instagram.svg' class='navicon' alt='instagram'>"
+
+      - href: https://orcid.org/0000-0002-4473-8360
+        text: "<img src='/images/orcid.svg' class='navicon' alt='ORCID'>"
+
+      - href: https://scholar.google.com/citations?user=kBypKr4AAAAJ&hl=en
+        text: "<img src='/images/google-scholar.svg' class='navicon' alt='Google Scholar'>"
+
+      - href: mailto:jlorenzo@polsoc.uc3m.es
+        icon: envelope
+
+  page-footer:
+    right:
+      - text: "© Javier Lorenzo-Rodriguez. 2026"
+
+format:
+  html:
+    theme:
+      light: flaty
+    css: styles.css
+    include-after-body: includes/mobile-navigation.html
+    toc: true
+    number-sections: false
+    cap-location: margin
+    title-block-banner: false
+
+editor: visual
+  

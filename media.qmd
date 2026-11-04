@@ -1,0 +1,127 @@
+---
+title: "MEDIOS"
+page-layout: full
+
+toc: false
+body-classes: media-page
+
+format:
+  html:
+    css: styles.css
+
+engine: knitr
+execute:
+  echo: false
+---
+
+```{r}
+#| include: false
+library(yaml)
+library(htmltools)
+
+source("R/media_render.R")
+media_data <- read_yaml("_data/media.yml")
+```
+
+```{r}
+#| results: asis
+#| message: false
+#| warning: false
+render_media_layout(media_data)
+```
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const search = document.querySelector("#media-search");
+  const yearSelect = document.querySelector("#media-year");
+  const formatButtons = [...document.querySelectorAll(".media-format-btn")];
+  const items = [...document.querySelectorAll('[data-media-item="1"]')];
+  const resultCount = document.querySelector("#media-results-count");
+  let activeFormat = "all";
+
+  const normalize = value => (value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+
+  function filtersAreActive() {
+    return normalize(search?.value) !== "" ||
+           activeFormat !== "all" ||
+           (yearSelect?.value || "all") !== "all";
+  }
+
+  function applyMediaFilters() {
+    const query = normalize(search?.value);
+    const year = yearSelect?.value || "all";
+    const filtering = filtersAreActive();
+    let visible = 0;
+
+    items.forEach(item => {
+      const matchesText = !query || normalize(item.textContent).includes(query);
+      const matchesFormat = activeFormat === "all" || item.dataset.format === activeFormat;
+      const matchesYear = year === "all" || item.dataset.year === year;
+      const matches = matchesText && matchesFormat && matchesYear;
+      const defaultHidden = item.dataset.defaultHidden === "true";
+
+      item.hidden = !matches || (!filtering && defaultHidden);
+      if (matches && (filtering || !defaultHidden)) visible += 1;
+    });
+
+    document.querySelectorAll(".medios-mosaic[data-group], .medios-rows[data-group]").forEach(container => {
+      const group = container.dataset.group;
+      const groupItems = [...container.querySelectorAll('[data-media-item="1"]')];
+      const hasVisible = groupItems.some(item => !item.hidden);
+      container.hidden = !hasVisible;
+      const heading = document.querySelector(`[data-group-heading="${group}"]`);
+      if (heading) heading.hidden = !hasVisible;
+    });
+
+    document.querySelectorAll(".medios-group-toggle").forEach(btn => {
+      const container = document.querySelector(`[data-group="${btn.dataset.group}"]`);
+      btn.hidden = filtering || !container || container.hidden;
+    });
+
+    if (resultCount) {
+      const total = Number(resultCount.dataset.total || items.length);
+      resultCount.textContent = filtering
+        ? `${visible} de ${total} resultados`
+        : `${total} resultados`;
+    }
+  }
+
+  search?.addEventListener("input", applyMediaFilters);
+  yearSelect?.addEventListener("change", applyMediaFilters);
+
+  formatButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeFormat = btn.dataset.format || "all";
+      formatButtons.forEach(b => b.classList.toggle("is-active", b === btn));
+      applyMediaFilters();
+    });
+  });
+
+  const prensaToggle = document.querySelector(".prensa-toggle");
+  if (prensaToggle) {
+    prensaToggle.addEventListener("click", () => {
+      document.querySelectorAll(".prensa-item[hidden]").forEach(el => el.removeAttribute("hidden"));
+      prensaToggle.remove();
+    });
+  }
+
+  document.querySelectorAll(".medios-group-toggle").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const group = btn.dataset.group;
+      const container = document.querySelector(`[data-group="${group}"]`);
+      if (container) {
+        container.querySelectorAll('[data-media-item="1"][hidden]').forEach(el => el.removeAttribute("hidden"));
+      }
+      btn.remove();
+    });
+  });
+
+  applyMediaFilters();
+});
+</script>
+```

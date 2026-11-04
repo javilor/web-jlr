@@ -1,0 +1,42 @@
+---
+pagetitle: "Javier Lorenzo Rodríguez"
+page-layout: full
+toc: false
+body-classes: home-page home-editorial
+---
+
+```{=html}
+<main class="editorial-home">
+  <section class="editorial-hero">
+    <div class="editorial-identity">
+      <div class="editorial-eyebrow">Universidad Carlos III de Madrid</div>
+
+      <h1 class="editorial-name">
+        <span>Javier</span>
+        <span class="editorial-surname">Lorenzo-Rodríguez</span>
+      </h1>
+
+      <p class="editorial-role">Profesor de Ciencia Política y métodos computacionales</p>
+
+      <p class="editorial-lead">
+        Doctor Europeo en Ciencia Política cuya investigación analiza el comportamiento
+        político y social en entornos digitales, la participación política y el uso
+        estratégico de Internet por partidos y élites mediante métodos cuantitativos
+        y big data.
+      </p>
+
+      <nav class="editorial-links" aria-label="Perfiles académicos">
+        <a href="https://scholar.google.com/citations?user=kBypKr4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar <span>↗</span></a>
+        <a href="https://orcid.org/0000-0002-4473-8360" target="_blank" rel="noopener">ORCID <span>↗</span></a>
+        <a href="https://github.com/javilor" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+        <a href="cv.html">CV <span>→</span></a>
+      </nav>
+    </div>
+
+    <figure class="editorial-portrait">
+      <img src="images/javier_profile2.jpeg" alt="Javier Lorenzo Rodríguez">
+    </figure>
+  </section>
+
+</main>
+```

@@ -1,0 +1,72 @@
+---
+title: "CONGRESOS"
+output-file: "congresos"
+page-layout: full
+body-classes: conferences-page
+
+format:
+  html:
+    css: styles.css
+
+execute:
+  echo: false
+---
+
+```{r}
+#| include: false
+library(yaml)
+library(htmltools)
+library(jsonlite)
+
+base_dir <- dirname(knitr::current_input())
+
+source(file.path(base_dir, "R", "conferences_render.R"))
+
+confs <- read_yaml(file.path(base_dir, "_data", "conferences.yml"))
+confs <- normalize_conferences(confs)
+```
+
+```{r}
+#| results: asis
+render_conference_filter(confs)
+cat('<div class="conf-layout">')
+cat('<div class="conf-map-col">')
+render_conference_map(confs)
+cat('</div>')
+cat('<div class="conf-list-col">')
+render_conference_list(confs)
+cat('</div>')
+cat('</div>')
+```
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const pills = document.querySelectorAll(".conf-filter-pill");
+  const items = document.querySelectorAll(".conf-item");
+  const yearGroups = document.querySelectorAll(".conf-year-group");
+
+  pills.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const tipo = btn.dataset.tipo || "";
+      pills.forEach(b => b.classList.remove("is-active"));
+      btn.classList.add("is-active");
+
+      items.forEach(item => {
+        const show = !tipo || item.dataset.tipo === tipo;
+        item.toggleAttribute("hidden", !show);
+      });
+
+      yearGroups.forEach(group => {
+        const anyVisible = group.querySelectorAll(".conf-item:not([hidden])").length > 0;
+        group.toggleAttribute("hidden", !anyVisible);
+      });
+
+      if (window.conferenceMapFilter) {
+        window.conferenceMapFilter(tipo);
+      }
+    });
+  });
+});
+</script>
+```

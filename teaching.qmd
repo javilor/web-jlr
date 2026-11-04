@@ -1,0 +1,26 @@
+---
+title: "Docencia"
+title-block-style: none
+output-file: "docencia"
+page-layout: full
+toc: false
+execute:
+  echo: false
+---
+
+
+
+```{r}
+#| include: false
+library(yaml)
+library(htmltools)
+base_dir <- dirname(knitr::current_input())
+source(file.path(base_dir, "R", "teach_render.R"))
+config <- read_yaml(file.path(base_dir, "_data", "teaching.yml"))
+items <- normalize_teaching(config$actividades)
+```
+
+```{r}
+#| results: asis
+render_teaching_areas(items, config)
+```

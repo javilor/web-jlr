@@ -1,0 +1,107 @@
+---
+title: "PUBLICACIONES"
+page-layout: full
+body-classes: publications-page
+format:
+  html:
+    css: styles.css
+engine: knitr
+execute:
+  echo: false
+---
+
+```{r}
+#| include: false
+library(yaml)
+library(htmltools)
+base_dir <- dirname(knitr::current_input())
+source(file.path(base_dir, "R", "pub_render.R"))
+pubs <- read_yaml(file.path(base_dir, "_data", "publications.yml"))
+pubs <- normalize_publications(pubs)
+```
+
+```{r}
+#| results: asis
+render_publications_layout(pubs)
+```
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const typePills = document.querySelectorAll(".pub-type-pill");
+  const catButtons = document.querySelectorAll(".cat-link");
+  const rows = document.querySelectorAll(".pub-row");
+  const catTrigger = document.getElementById("pub-cat-trigger");
+  const catPanel = document.getElementById("pub-cat-panel");
+
+  let selectedType = "";
+  let selectedCat = "";
+
+  function applyFilters() {
+    rows.forEach(row => {
+      const type = row.dataset.type || "";
+      const cats = row.dataset.cats || "";
+      const showType = !selectedType || type === selectedType;
+      const showCat = !selectedCat || cats.split(" ").includes(selectedCat);
+      row.classList.toggle("is-hidden", !(showType && showCat));
+    });
+  }
+
+  typePills.forEach(btn => {
+    btn.addEventListener("click", () => {
+      selectedType = btn.dataset.type || "";
+      typePills.forEach(b => b.classList.remove("is-active"));
+      btn.classList.add("is-active");
+      applyFilters();
+    });
+  });
+
+  catButtons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      selectedCat = btn.dataset.cat || "";
+      catButtons.forEach(b => b.classList.remove("is-active"));
+      btn.classList.add("is-active");
+      if (catTrigger) catTrigger.classList.toggle("has-filter", !!selectedCat);
+      applyFilters();
+    });
+  });
+
+  if (catTrigger && catPanel) {
+    catTrigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const open = catPanel.hasAttribute("hidden");
+      if (open) {
+        catPanel.removeAttribute("hidden");
+      } else {
+        catPanel.setAttribute("hidden", "");
+      }
+      catTrigger.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!catPanel.hasAttribute("hidden") &&
+          !catPanel.contains(e.target) &&
+          e.target !== catTrigger) {
+        catPanel.setAttribute("hidden", "");
+        catTrigger.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+});
+</script>
+```
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll(".pub-toggle").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const panel = document.getElementById(btn.dataset.target);
+      if (!panel) return;
+      panel.hidden = !panel.hidden;
+      btn.classList.toggle("is-active", !panel.hidden);
+    });
+  });
+});
+</script>
+```
