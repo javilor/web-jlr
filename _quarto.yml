@@ -8,6 +8,8 @@ website:
   cookie-consent: true
   search: true
   title: "JLR"
+  site-url: https://javierlorenzorodriguez.com
+  open-graph: true
 
   navbar:
     pinned: true
