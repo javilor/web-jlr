@@ -10,6 +10,7 @@ website:
   title: "JLR"
   site-url: https://javierlorenzorodriguez.com
   open-graph: true
+  favicon: images/favicon.png
 
   navbar:
     pinned: true
