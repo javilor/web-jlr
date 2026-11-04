@@ -3,6 +3,7 @@ pagetitle: "Javier Lorenzo Rodríguez"
 page-layout: full
 toc: false
 body-classes: home-page home-editorial
+image: images/javier_profile2.jpeg
 ---
 
 ```{=html}
