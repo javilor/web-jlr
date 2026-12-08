@@ -1,57 +1,12 @@
 apariciones:
 
-- medio: 65 y más
-  formato: Prensa digital
-  tema: “Comparador de programas electorales del 29N-pensiones y dependencia”
-  fecha: ’2026-11-13’
-  url: https://www.65ymas.com/sociedad/politica/comparador-programas-electorales-29-n-pensiones-dependencia-centran-medidas-mayores_87452_102.html
-  rol: ‘Entrevistado’
-  imagen: 'images/medios/65ymas.png'
-  logo: 
-
-- medio: 65 y más
-  formato: Prensa digital
-  tema: Mayores reclaman pensiones, cuidados dignos y el fin del edadismo
-  fecha: ‘2026-11-29’
-  url: https://www.65ymas.com/sociedad/asociaciones-de-mayores/29-n-mayores-exigen-pensiones-cuidados-dignos-acabar-con-edadismo-garantizar-derechos_87402_102.html
-  rol: ‘Entrevistado’
-  imagen: 'images/medios/65ymas.png'
-  logo: 
-
-- medio: KQ2- ABC
+- medio: KQ2-ABC
   formato: Prensa digital
   tema: Las elecciones en España y la izquierda europea
   fecha: '2026-11-30'
   url: https://www.kq2.com/cnn/cnn-spanish/2026/11/30/las-elecciones-en-espana-asestan-otro-golpe-a-la-menguante-izquierda-europea-quien-sigue-en-pie/
-  rol: ‘Citado’
-  imagen: 'images/medios/kq2abc.png'
-  logo: 
-
-- medio: COPE
-  formato: Radio-Podcast
-  tema: Javier Lorenzo analiza las elecciones de Brasil
-  fecha: '2022-10-29'
-  url: https://www.cope.es/actualidad/internacional/audios/javier-lorenzo-profesor-politicas-carlos-iii-analiza-que-puede-pasar-este-domingo-brasil-20221029_2093911
-  rol: ‘Entrevistado'
-  imagen: 'images/medios/cope.jpg'
-  logo: 
-
-- medio: CNN en Español
-  formato: Prensa digital
-  tema: Claves de las elecciones en España, Trump y Milei
-  fecha: '2026-12-01'
-  url: https://cnnespanol.cnn.com/2026/12/01/espana/espania-claves-elecciones-trump-milei-orix
-  rol: ‘Entrevistado’
-  imagen: 'images/medios/cnn.png'
-  logo: 
-
-- medio: Canal UNED
-  formato: Mesa redonda
-  tema: ¿Qué ofrecen los partidos políticos en la red? Una visión de la oferta de los partidos españoles en la red durante las campañas electorales
-  fecha: ‘2013-05-28’
-  url: https://canal.uned.es/video/5a6f363ab1111f6d308b4593
-  rol: ‘Ponente’
-  imagen: 'images/medios/uned.jpg’
+  rol: Citado
+  imagen: images/medios/kq2acb.png
   logo: ''
 
 - medio: CNN en Español
@@ -59,80 +14,98 @@ apariciones:
   tema: Elecciones en España y la izquierda europea
   fecha: '2026-11-30'
   url: https://cnnespanol.cnn.com/2026/11/30/mundo/elecciones-espana-izquierda-europa-trax
-  rol: ‘Entrevistado’
-  imagen: 'images/medios/cnn.png'
-  logo: 
+  rol: Entrevistado
+  imagen: images/medios/cnn.png
+  logo: ''
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: Mayores reclaman pensiones, cuidados dignos y el fin del edadismo
+  fecha: '2026-11-29'
+  url: https://www.65ymas.com/sociedad/asociaciones-de-mayores/29-n-mayores-exigen-pensiones-cuidados-dignos-acabar-con-edadismo-garantizar-derechos_87402_102.html
+  rol: Entrevistado
+  imagen: images/medios/65ymas.png
+  logo: ''
 
 - medio: Colegio Mayor Santillana
   formato: Mesa redonda
   tema: Tu voto, nuestro poder, su responsabilidad
-  fecha: ’2026-11-29’
+  fecha: '2026-11-29'
   url: https://cmsantillana.org/javier-lorenzo/
-  rol: ‘Ponente’
-  imagen: 'images/medios/colegiosantillana.png’
+  rol: Ponente
+  imagen: images/medios/colegiosantillana.png
   logo: ''
 
-- medio: Público
-  formato: Prensa digital
-  tema: “El NO-DO en tiempos de YouTube - las polémicas con Broncano y Jordi Wild anticipan el control mediático que promueve Vox”
-  fecha: ‘2026-11-13’
-  url: https://www.publico.es/politica/do-tiempos-youtube-polemicas-broncano-jordi-wild-anticipan-control-mediatico-promueve-vox.html
-  rol: ‘Entrevistado’
-  imagen: 'images/medios/publico.jpg'
-  logo: 
-
-- medio: El Confidencial
-  formato: Prensa digital
-  tema: Una generación de votantes desconectados y polarizados
-  fecha: '2023-07-15'
-  url: https://www.elconfidencial.com/espana/2023-07-15/generacion-votantes-desconectados-politica-polarizados_3698068/
-  rol: ‘Entrevistado’
-  imagen: 'images/medios/confindencial.png’
+- medio: France 24
+  formato: Televisión
+  tema: España decide su futuro político en las urnas
+  fecha: '2026-11-29'
+  url: https://x.com/i/broadcasts/2ybpJYeJZazlKp
+  rol: Entrevistado
+  imagen: images/medios/france24.png
   logo: ''
 
 - medio: HuffPost
   formato: Prensa digital
   tema: El tono de Feijóo y la estrategia de Sánchez en el cara a cara electoral
-  fecha: ‘2026-11-20’
+  fecha: '2026-11-20'
   url: https://www.huffingtonpost.es/politica/del-tono-feijoo-estrategia-sanchez-que-dicen-analistas-cara-cara-electoral-f202611.html
-  rol: ‘Citado’
-  imagen:  'images/medios/huffpost.jpeg’
+  rol: Citado
+  imagen: images/medios/huffpost.jpeg
   logo: ''
 
 - medio: Público
   formato: Prensa digital
-  tema: Feijóo va de periodista y Sánchez de presidenciable en un debate donde hasta las corbatas hablaron
-  fecha: '2026-11-20’
+  tema: 'Feijóo va de "periodista" y Sánchez de "presidenciable" en un debate donde hasta las corbatas hablaron'
+  fecha: '2026-11-20'
   url: https://www.publico.es/politica/feijoo-periodista-sanchez-presidenciable-debate-corbatas-hablaron.html
-  rol: ‘Entrevistado’
-  imagen: 'images/medios/publico.jpg'
-  logo:
-
-- medio: France 24
-  formato: Televisión
-  tema: España decide su futuro político en las urnas
-  fecha: ‘2026-11-29’
-  url: https://x.com/i/broadcasts/2ybpJYeJZazlKp
-  rol: ‘Entrevistado’
-  imagen: 'images/medios/france24.png’
+  rol: Entrevistado
+  imagen: images/medios/publico.jpg
   logo: ''
 
 - medio: Antena 3 Noticias
   formato: Televisión
-  tema: "El efecto que tenga el cara a cara en las tertulias posteriores es lo que puede tener mayor impacto en el electorado"
+  tema: 'Javier Lorenzo: "El efecto que tenga el cara a cara en las tertulias posteriores es lo que puede tener mayor impacto en el electorado"'
   fecha: '2026-11-19'
   url: https://www.antena3.com/noticias/espana/javier-lorenzo-efecto-que-tenga-cara-cara-tertulias-posteriores-que-puede-tener-mayor-impacto-electorado_202611196afeb9db21e74551e81f240a.html
-  rol: ‘Entrevistado’
-  imagen: 'images/medios/a3noticias_caracara.png’
+  rol: Entrevistado
+  imagen: images/medios/a3noticias_caracara.png
+  logo: ''
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: 'Comparador de programas electorales del 29N: pensiones y dependencia'
+  fecha: '2026-11-13'
+  url: https://www.65ymas.com/sociedad/politica/comparador-programas-electorales-29-n-pensiones-dependencia-centran-medidas-mayores_87452_102.html
+  rol: Entrevistado
+  imagen: images/medios/65ymas.png
+  logo: ''
+
+- medio: Público
+  formato: Prensa digital
+  tema: 'El NO-DO en tiempos de YouTube: las polémicas con Broncano y Jordi Wild anticipan el control mediático que promueve Vox'
+  fecha: '2026-11-13'
+  url: https://www.publico.es/politica/do-tiempos-youtube-polemicas-broncano-jordi-wild-anticipan-control-mediatico-promueve-vox.html
+  rol: Entrevistado
+  imagen: images/medios/publico.jpg
   logo: ''
 
 - medio: Antena 3 Noticias
   formato: Televisión
-  tema: El politólogo Javier Lorenzo no duda de la entrada de Vox en el Gobierno - Ya tenemos la experiencia de los autonómicos
+  tema: 'El politólogo Javier Lorenzo no duda de la entrada de Vox en el Gobierno: "Ya tenemos la experiencia de los autonómicos"'
   fecha: '2026-12-03'
   url: https://www.antena3.com/noticias/espana/politologo-javier-lorenzo-duda-entrada-vox-gobierno-tenemos-experiencia-autonomicos_202612036b11223e1a01822aa0b4a96a.html
   rol: Entrevistado
-  imagen: 'images/medios/a3noticias_voxgob.png’
+  imagen: images/medios/a3noticias_voxgob.png
+  logo: ''
+
+- medio: CNN en Español
+  formato: Prensa digital
+  tema: Claves de las elecciones en España, Trump y Milei
+  fecha: '2026-12-01'
+  url: https://cnnespanol.cnn.com/2026/12/01/espana/espania-claves-elecciones-trump-milei-orix
+  rol: Entrevistado
+  imagen: images/medios/cnn.png
   logo: ''
 
 - medio: PR Noticias
@@ -140,13 +113,39 @@ apariciones:
   tema: La desinformación se consolida como una amenaza híbrida
   fecha: '2026-08-19'
   url: https://prnoticias.com/2026/08/19/la-desinformacion-se-consolida-como-una-amenaza-hibrida/
-  rol: ‘Citado’
-  imagen: 'images/medios/prnoticias.png’
+  rol: Citado
+  imagen: images/medios/prnoticias.png
   logo: ''
-  
+
+- medio: El Confidencial
+  formato: Prensa digital
+  tema: Una generación de votantes desconectados y polarizados
+  fecha: '2023-07-15'
+  url: https://www.elconfidencial.com/espana/2023-07-15/generacion-votantes-desconectados-politica-polarizados_3698068/
+  rol: Entrevistado
+  imagen: images/medios/confidencial.png
+  logo: ''
+
+- medio: COPE
+  formato: Radio-Podcast
+  tema: Javier Lorenzo analiza las elecciones de Brasil
+  fecha: '2022-10-29'
+  url: https://www.cope.es/actualidad/internacional/audios/javier-lorenzo-profesor-politicas-carlos-iii-analiza-que-puede-pasar-este-domingo-brasil-20221029_2093911
+  rol: Entrevistado
+  imagen: images/medios/cope.jpg
+  logo: ''
+
+- medio: Canal UNED
+  formato: Mesa redonda
+  tema: ¿Qué ofrecen los partidos políticos en la red? Una visión de la oferta de los partidos españoles en la red durante las campañas electorales
+  fecha: '2013-05-28'
+  url: https://canal.uned.es/video/5a6f363ab1111f6d308b4593
+  rol: Ponente
+  imagen: images/medios/uned.jpg
+  logo: ''
 - medio: La Sexta Noticias
   formato: Televisión
-  tema: 'El efecto meme detrás de los saqueos en Barcelona - muchos menores participaron en los disturbios para generar contenidos virales '
+  tema: 'El efecto meme detrás de los saqueos en Barcelona: muchos menores participaron en los disturbios para generar contenidos virales '
   fecha: '2026-10-26'
   url: https://www.lasexta.com/noticias/sociedad/efecto-meme-detras-saqueos-barcelona-muchos-menores-participaron-disturbios-generar-contenidos-virales_202610266adfaf7ca9eeee544aad8225.html
   rol: Entrevistado
@@ -164,7 +163,7 @@ apariciones:
 
 - medio: El Espectador
   formato: Prensa digital
-  tema: 'Vivienda en España - donde todos vieron una crisis, Sánchez vio una salida'
+  tema: 'Vivienda en España: donde todos vieron una crisis, Sánchez vio una salida'
   fecha: '2026-10-05'
   url: https://www.elespectador.com/mundo/europa/vivienda-en-espana-la-crisis-le-sirve-a-sanchez/
   rol: Citado
