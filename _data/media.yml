@@ -51,7 +51,7 @@ apariciones:
   fecha: ‘2013-05-28’
   url: https://canal.uned.es/video/5a6f363ab1111f6d308b4593
   rol: ‘Ponente’
-  imagen:'images/medios/uned.jpg’
+  imagen: 'images/medios/uned.jpg’
   logo: ''
 
 - medio: CNN en Español
