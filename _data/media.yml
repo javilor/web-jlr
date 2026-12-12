@@ -1,5 +1,14 @@
 apariciones:
 
+- medio: Antena 3 Noticias
+  formato: Televisión
+  tema: "Javier Lorenzo, politólogo, analiza el traspaso de poderes entre Sánchez y Feijóo."
+  fecha: '2026-12-10'
+  url: https://www.antena3.com/noticias/espana/javier-lorenzo-politologo-analiza-traspaso-poderes-sanchez-feijoo-evidente-que-hay-tension_202612106b1a5f22d217125ea39a544a.html
+  rol: Entrevistado
+  imagen: images/medios/a3_101226.png 
+  logo: 
+  
 - medio: KQ2-ABC
   formato: Prensa digital
   tema: Las elecciones en España y la izquierda europea
