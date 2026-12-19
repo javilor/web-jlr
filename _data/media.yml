@@ -2,6 +2,15 @@ apariciones:
 
 - medio: Antena 3 Noticias
   formato: Televisión
+  tema: "Caso Buxadé: Esta investigación viene a tensar más la negociación PP-Vox"
+  fecha: '2026-12-18'
+  url: atresplayer.com/antena3/noticias/noticias-de-la-manana/diciembre-2026/18-12-26-la-udef-abandona-la-sede-de-vox-tras-casi-once-horas-de-investigacion-por-orden-de-la-fiscalia-europea_6b24e1aa1c661c0007dba566/
+  rol: Entrevistado
+  imagen: images/medios/181226_a3_casobuxade.png  
+  logo: 
+
+- medio: Antena 3 Noticias
+  formato: Televisión
   tema: "Javier Lorenzo, politólogo, analiza el traspaso de poderes entre Sánchez y Feijóo."
   fecha: '2026-12-10'
   url: https://www.antena3.com/noticias/espana/javier-lorenzo-politologo-analiza-traspaso-poderes-sanchez-feijoo-evidente-que-hay-tension_202612106b1a5f22d217125ea39a544a.html
