@@ -2,6 +2,24 @@ apariciones:
 
 - medio: Antena 3 Noticias
   formato: Televisión
+  tema: "El nuevo congreso: hay dos pesos pesados de PP y Vox en la presidencia"
+  fecha: '2026-12-24'
+  url: https://www.antena3.com/noticias/espana/javier-lorenzo-doctor-ciencia-politica-nuevo-congreso-hay-dos-pesos-pesados-vox-presidencia_202612246b2cd4e2e379b114e4e3a2af.html
+  rol: Entrevistado
+  imagen: images/medios/a3_cayetanacongreso.png  
+  logo:
+
+- medio: 65 y más
+  formato: Prensa digital
+  tema: Los mayores siguen sin estar representados en el Congreso - solo 23 diputados tienen más de 65 años 
+  fecha: '2026-12-23'
+  url: https://www.65ymas.com/sociedad/politica/mayores-siguen-sin-estar-representados-en-congreso-diputados-mas-65-anos_88642_102.html
+  rol: Entrevistado
+  imagen: 
+  logo: images/medios/65ymas.png
+
+- medio: Antena 3 Noticias
+  formato: Televisión
   tema: "Caso Buxadé: Esta investigación viene a tensar más la negociación PP-Vox"
   fecha: '2026-12-18'
   url: atresplayer.com/antena3/noticias/noticias-de-la-manana/diciembre-2026/18-12-26-la-udef-abandona-la-sede-de-vox-tras-casi-once-horas-de-investigacion-por-orden-de-la-fiscalia-europea_6b24e1aa1c661c0007dba566/
